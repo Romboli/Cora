@@ -55,6 +55,18 @@ def test_github_attribution():
         check_text(mailbox, ())
 
 
+def test_integrated_rebase_identity():
+    email = "123+sample@" + "users.noreply.github.com"
+    author = f"sample <{email}> 1 +0000"
+    rebased = f"Sam <{email}> 2 +0000"
+    check_identity(author)
+    check_identity(rebased, committer=True, integrated_author=author)
+    with pytest.raises(ValueError):
+        check_identity(rebased, committer=True)
+    with pytest.raises(ValueError):
+        check_identity(rebased.replace("123+", "124+"), committer=True, integrated_author=author)
+
+
 def test_policy_missing_or_empty(tmp_path, monkeypatch):
     path = tmp_path / "policy"
     monkeypatch.setenv("CORA_PRIVACY_FILE", str(path))
