@@ -3,7 +3,7 @@
   "private": true,
   "devDependencies": {
     "jscpd": "5.5.0",
-    "playwright": "1.57.0",
+    "playwright": "1.66.1",
     "prettier": "3.10.3"
   }
 }
