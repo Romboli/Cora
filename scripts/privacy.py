@@ -101,9 +101,15 @@ def check_assets(root):
         check_file(file.name, file.read_bytes(), denied)
 
 
-def check_identity(line):
-    if line.rsplit(" ", 2)[0] != IDENTITY:
-        raise ValueError("Use the institutional Git identity for publication")
+def check_identity(line, *, committer=False):
+    identity = line.rsplit(" ", 2)[0]
+    if identity == IDENTITY or (committer and identity == "GitHub <noreply@github.com>"):
+        return
+    if not re.fullmatch(
+        r"([A-Za-z0-9][A-Za-z0-9-]{0,38}) <[1-9][0-9]*\+\1@users[.]noreply[.]github[.]com>",
+        identity,
+    ):
+        raise ValueError("Use the GitHub login and matching ID-based noreply address")
 
 
 def check_tree(tree, seen, denied):
@@ -143,7 +149,15 @@ def check_history(head, *exclude):
         for line in headers.splitlines():
             kind, value = line.split(" ", 1)
             if kind in {"author", "committer"}:
-                check_identity(value)
+                check_identity(value, committer=kind == "committer")
+            elif kind == "gpgsig" and "committer GitHub <noreply@github.com> " in headers:
+                continue
+            elif (
+                kind == ""
+                and "\ngpgsig " in headers
+                and "committer GitHub <noreply@github.com> " in headers
+            ):
+                continue
             elif kind not in {"parent", "tree"}:
                 raise ValueError("Unexpected commit metadata")
         check_text(message, denied)
@@ -158,13 +172,13 @@ if __name__ == "__main__":
             for field in ("GIT_AUTHOR_IDENT", "GIT_COMMITTER_IDENT"):
                 check_identity(git("var", field).decode().strip())
             check_text(Path(file).read_text(), terms())
-        case ["outgoing", target, head, base]:
+        case ["outgoing", target, head]:
             if not terms():
                 sys.exit("Missing local publication policy")
             check_text(target, terms())
             if git("cat-file", "-t", head).strip() != b"commit":
                 sys.exit("Only direct commit references are allowed")
-            check_history(head, "^" + base)
+            check_history(head)
         case ["history", ref]:
             check_history(ref)
         case ["assets", folder]:

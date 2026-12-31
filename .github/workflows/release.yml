@@ -10,7 +10,7 @@ jobs:
     uses: ./.github/workflows/qa.yml
   publish:
     needs: quality
-    if: github.repository == 'Romboli/Cora' && !github.event.repository.private && endsWith(github.actor, '[bot]')
+    if: github.repository == 'Romboli/Cora' && !github.event.repository.private && github.ref_type == 'tag'
     runs-on: ubuntu-latest
     permissions:
       contents: write

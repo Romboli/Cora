@@ -40,6 +40,17 @@ def test_identity():
         check_identity("Example <qa@example.org> 0 +0000")
 
 
+def test_github_attribution():
+    mailbox = "123+sample-user@" + "users.noreply.github.com"
+    check_identity(f"sample-user <{mailbox}> 0 +0000")
+    check_identity("GitHub <noreply@github.com> 0 +0000", committer=True)
+    for invalid in [f"Full Name <{mailbox}>", f"other <{mailbox}>", "sample-user <qa@example.org>"]:
+        with pytest.raises(ValueError):
+            check_identity(invalid + " 0 +0000")
+    with pytest.raises(ValueError):
+        check_text(mailbox, ())
+
+
 def test_policy_missing_or_empty(tmp_path, monkeypatch):
     path = tmp_path / "policy"
     monkeypatch.setenv("CORA_PRIVACY_FILE", str(path))
