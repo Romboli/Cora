@@ -1,0 +1,3 @@
+vendor_id: "RMBL"
+shaping:
+  test_directory: tests/shaping

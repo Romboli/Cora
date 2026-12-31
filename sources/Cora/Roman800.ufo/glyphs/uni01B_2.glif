@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni01B2" format="2">
+  <advance width="731"/>
+  <unicode hex="01B2"/>
+  <outline>
+    <contour>
+      <point x="49.400001525878906" y="672.0" type="line"/>
+      <point x="192.0" y="672.0" type="line"/>
+      <point x="192.0" y="228.47999572753906" type="line" smooth="yes"/>
+      <point x="192.0" y="105.19999694824219"/>
+      <point x="350.8800048828125" y="105.19999694824219" type="qcurve" smooth="yes"/>
+      <point x="404.9245322942734" y="106.37312197685242"/>
+      <point x="442.71187829971313" y="142.52249717712402" type="qcurve" smooth="yes"/>
+      <point x="480.4992243051529" y="178.67187237739563"/>
+      <point x="503.83501052856445" y="235.71999740600586" type="qcurve" smooth="yes"/>
+      <point x="527.170796751976" y="292.7681224346161"/>
+      <point x="537.8606448173523" y="356.6374969482422" type="qcurve" smooth="yes"/>
+      <point x="548.5504928827286" y="420.5068714618683"/>
+      <point x="548.4000244140625" y="477.1199951171875" type="qcurve" smooth="yes"/>
+      <point x="548.4000244140625" y="638.0"/>
+      <point x="502.3999938964844" y="660.0" type="qcurve"/>
+      <point x="641.0" y="681.0" type="line"/>
+      <point x="691.0" y="645.0"/>
+      <point x="691.0" y="483.8399963378906" type="qcurve" smooth="yes"/>
+      <point x="691.3324999809265" y="396.9715604186058"/>
+      <point x="673.732500076294" y="310.1312487125397" type="qcurve" smooth="yes"/>
+      <point x="656.1325001716614" y="223.29093700647354"/>
+      <point x="616.6100006103516" y="150.73999977111816" type="qcurve" smooth="yes"/>
+      <point x="577.0875010490417" y="78.18906253576279"/>
+      <point x="511.6525020599365" y="34.18875002861023" type="qcurve" smooth="yes"/>
+      <point x="446.2175030708313" y="-9.811562478542328"/>
+      <point x="350.8800048828125" y="-11.0" type="qcurve"/>
+      <point x="49.400001525878906" y="-11.0"/>
+      <point x="49.400001525878906" y="228.47999572753906" type="qcurve" smooth="yes"/>
+    </contour>
+  </outline>
+</glyph>

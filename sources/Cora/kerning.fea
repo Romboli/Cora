@@ -1,0 +1,244 @@
+# Enumerate pairs explicitly to avoid class defaults affecting unlisted neighbors.
+@kernLowerJ = [j uni0237];
+@kernUpperA = [A Aacute Abreve Acircumflex Adieresis Agrave Amacron Aogonek Aring Aringacute Atilde
+    uni01CD uni01DE uni01E0 uni0226 uni1EA0 uni1EA2 uni1EA4 uni1EA6 uni1EA8 uni1EAA uni1EAC uni1EAE
+    uni1EB0 uni1EB2 uni1EB4 uni1EB6 uni212B];
+@kernLowerR = [r racute rcaron uni0157 uni1E59 uni1E5B uni1E5D uni1E5F];
+@kernUpperVWY = [V W Wacute Wcircumflex Wdieresis Wgrave Y Yacute Ycircumflex Ydieresis Ygrave uni0232
+    uni1E7C uni1E7E uni1E86 uni1E88 uni1E8E uni1EF4 uni1EF6 uni1EF8];
+@kernLowerVWY = [uni0233 uni1E7D uni1E7F uni1E87 uni1E89 uni1E8F uni1E98 uni1E99 uni1EF5 uni1EF7
+    uni1EF9 v w wacute wcircumflex wdieresis wgrave y yacute ycircumflex ydieresis ygrave];
+@kernUpperL = [L Lacute Lcaron uni013B uni1E36 uni1E38 uni1E3A uni1E3C];
+@kernPunctuation = [comma period];
+@kernLowerF = [f uni1E1F];
+@kernUpperP = [P uni1E54 uni1E56];
+@kernUpperT = [T Tcaron uni0162 uni021A uni1E6A uni1E6C uni1E6E uni1E70];
+@kernLowerRound = [a aacute agrave aogonek aring c ccedilla d e eacute egrave eogonek g o oacute ograve
+    ohorn q s scedilla uni0123 uni01EB uni0219 uni0229 uni1E0D uni1E0F uni1E11 uni1E13 uni1E19 uni1E1B
+    uni1E63 uni1EA1 uni1EB9 uni1ECD uni1EE3];
+@kernUpperVY = [V Y Yacute Ycircumflex Ydieresis Ygrave uni0232 uni1E7C uni1E7E uni1E8E uni1EF4 uni1EF6
+    uni1EF8];
+@kernLowerO = [o oacute obreve ocircumflex odieresis ograve ohorn ohungarumlaut omacron otilde uni01D2
+    uni01EB uni01ED uni022B uni022D uni022F uni0231 uni1E4D uni1E4F uni1E51 uni1E53 uni1ECD uni1ECF
+    uni1ED1 uni1ED3 uni1ED5 uni1ED7 uni1ED9 uni1EDB uni1EDD uni1EDF uni1EE1 uni1EE3];
+@kernWideBeforeJ = [paragraph uni2082 uni208D];
+
+feature kern {
+    pos A quotedblleft -35;
+    enum pos [C Cacute Ccaron Ccedilla Ccircumflex Cdotaccent D Dcaron Q uni1E08 uni1E0A uni1E0C uni1E0E
+        uni1E10 uni1E12] [A Aacute Abreve Acircumflex Adieresis Agrave Amacron Aogonek Aring Aringacute
+        Atilde V X Y Yacute Ycircumflex Ydieresis Ygrave uni01CD uni01DE uni01E0 uni0226 uni0232 uni1E7C
+        uni1E7E uni1E8A uni1E8C uni1E8E uni1EA0 uni1EA2 uni1EA4 uni1EA6 uni1EA8 uni1EAA uni1EAC uni1EAE
+        uni1EB0 uni1EB2 uni1EB4 uni1EB6 uni1EF4 uni1EF6 uni1EF8 uni212B] -17;
+    enum pos [F uni1E1E] [A Aacute Abreve Acircumflex Adieresis Agrave Amacron Aogonek Aring Aringacute
+        Atilde comma period uni01CD uni01DE uni01E0 uni0226 uni1EA0 uni1EA2 uni1EA4 uni1EA6 uni1EA8
+        uni1EAA uni1EAC uni1EAE uni1EB0 uni1EB2 uni1EB4 uni1EB6 uni212B] -49;
+    enum pos F [a aacute acircumflex adieresis agrave aogonek atilde e eacute ecircumflex edieresis
+        egrave eogonek o oacute ocircumflex odieresis ograve ohorn otilde r uni0157 uni01EB uni0229
+        uni1E19 uni1E1B uni1E5B uni1E5F uni1EA1 uni1EB9 uni1ECD uni1EE3] -24;
+    enum pos [K R Racute Rcaron X uni0136 uni0156 uni01E8 uni1E30 uni1E32 uni1E34 uni1E58 uni1E5A uni1E5C
+        uni1E5E uni1E8A uni1E8C] [C Cacute Ccaron Ccedilla Ccircumflex Cdotaccent G Gbreve Gcaron
+        Gcircumflex Gdotaccent O Oacute Obreve Ocircumflex Odieresis Ograve Ohorn Ohungarumlaut Omacron
+        Otilde Q uni0122 uni01D1 uni01EA uni01EC uni01F4 uni022A uni022C uni022E uni0230 uni1E08 uni1E20
+        uni1E4C uni1E4E uni1E50 uni1E52 uni1ECC uni1ECE uni1ED0 uni1ED2 uni1ED4 uni1ED6 uni1ED8 uni1EDA
+        uni1EDC uni1EDE uni1EE0 uni1EE2] -25;
+    enum pos [K R Racute Rcaron X uni0136 uni0156 uni01E8 uni1E30 uni1E32 uni1E34 uni1E58 uni1E5A uni1E5C
+        uni1E5E uni1E8A uni1E8C] [a aacute abreve acircumflex adieresis agrave amacron aogonek aring
+        aringacute atilde e eacute ebreve ecaron ecircumflex edieresis edotaccent egrave emacron eogonek
+        o oacute obreve ocircumflex odieresis ograve ohorn ohungarumlaut omacron otilde u uacute ubreve
+        ucircumflex udieresis ugrave uhorn uhungarumlaut umacron uni01CE uni01D2 uni01D4 uni01D6 uni01D8
+        uni01DA uni01DC uni01DF uni01E1 uni01EB uni01ED uni0227 uni0229 uni022B uni022D uni022F uni0231
+        uni1E15 uni1E17 uni1E19 uni1E1B uni1E1D uni1E4D uni1E4F uni1E51 uni1E53 uni1E75 uni1E77 uni1E79
+        uni1E7B uni1EA1 uni1EA3 uni1EA5 uni1EA7 uni1EA9 uni1EAB uni1EAD uni1EAF uni1EB1 uni1EB3 uni1EB5
+        uni1EB7 uni1EB9 uni1EBB uni1EBD uni1EBF uni1EC1 uni1EC3 uni1EC5 uni1EC7 uni1ECD uni1ECF uni1ED1
+        uni1ED3 uni1ED5 uni1ED7 uni1ED9 uni1EDB uni1EDD uni1EDF uni1EE1 uni1EE3 uni1EE5 uni1EE7 uni1EE9
+        uni1EEB uni1EED uni1EEF uni1EF1 uogonek uring utilde] -15;
+    enum pos [K uni0136 uni01E8 uni1E30 uni1E32 uni1E34] @kernLowerVWY -36;
+    enum pos @kernUpperL [C Cacute Ccaron Ccedilla Ccircumflex Cdotaccent O Oacute Obreve Ocircumflex
+        Odieresis Ograve Ohorn Ohungarumlaut Omacron Otilde uni01D1 uni01EA uni01EC uni022A uni022C
+        uni022E uni0230 uni1E08 uni1E4C uni1E4E uni1E50 uni1E52 uni1ECC uni1ECE uni1ED0 uni1ED2 uni1ED4
+        uni1ED6 uni1ED8 uni1EDA uni1EDC uni1EDE uni1EE0 uni1EE2] -21;
+    enum pos @kernUpperL [T Tcaron U Uacute Ubreve Ucircumflex Udieresis Ugrave Uhorn Uhungarumlaut
+        Umacron Uogonek Uring Utilde V W Wacute Wcircumflex Wdieresis Wgrave Y Yacute Ycircumflex
+        Ydieresis Ygrave uni0162 uni01D3 uni01D5 uni01D7 uni01D9 uni01DB uni021A uni0232 uni1E6A uni1E6C
+        uni1E6E uni1E70 uni1E74 uni1E76 uni1E78 uni1E7A uni1E7C uni1E7E uni1E86 uni1E88 uni1E8E uni1EE4
+        uni1EE6 uni1EE8 uni1EEA uni1EEC uni1EEE uni1EF0 uni1EF4 uni1EF6 uni1EF8] -45;
+    enum pos @kernUpperL [quotedblright quoteright uni02BC] -35;
+    pos L quotesingle -48;
+    enum pos @kernUpperL [uni0233 uni1E8F uni1E99 uni1EF5 uni1EF7 uni1EF9 y yacute ycircumflex ydieresis
+        ygrave] -30;
+    enum pos @kernUpperP @kernUpperA -48;
+    enum pos P [a aacute acircumflex adieresis agrave aogonek atilde e eacute ecircumflex edieresis
+        egrave eogonek o ohorn uni01EB uni0229 uni1E19 uni1E1B uni1EA1 uni1EB9 uni1ECD uni1EE3] -20;
+    enum pos @kernUpperP @kernPunctuation -66;
+    enum pos [R Racute Rcaron uni0156 uni1E58 uni1E5A uni1E5C uni1E5E] [T Tcaron V Y Yacute Ycircumflex
+        Ydieresis Ygrave uni0162 uni021A uni0232 uni1E6A uni1E6C uni1E6E uni1E70 uni1E7C uni1E7E uni1E8E
+        uni1EF4 uni1EF6 uni1EF8] -17;
+    enum pos [T Tcaron W Wacute Wcircumflex Wdieresis Wgrave uni0162 uni021A uni1E6A uni1E6C uni1E6E
+        uni1E70 uni1E86 uni1E88] @kernUpperA -41;
+    enum pos @kernUpperT @kernLowerRound -65;
+    enum pos @kernUpperT [abreve acircumflex adieresis amacron atilde ebreve ecaron ecircumflex edieresis
+        emacron obreve ocircumflex odieresis omacron otilde ubreve ucircumflex udieresis umacron uni01CE
+        uni01D2 uni01D4 uni1EBD utilde] -42;
+    enum pos @kernUpperT [comma hyphen period uni2010 uni2011] -58;
+    enum pos T [ellipsis m n p r u uacute ugrave uhorn uni0146 uni0157 uni1E43 uni1E47 uni1E49 uni1E4B
+        uni1E5B uni1E5F uni1E75 uni1E77 uni1E7F uni1E89 uni1EE5 uni1EF1 uni1EF5 uogonek uring v w y] -47;
+    enum pos [Tcaron uni0162 uni021A uni1E6A uni1E6C uni1E6E uni1E70] [m n p r u uacute ugrave uhorn
+        uni0146 uni0157 uni1E43 uni1E47 uni1E49 uni1E4B uni1E5B uni1E5F uni1E75 uni1E77 uni1E7F uni1E89
+        uni1EE5 uni1EF1 uni1EF5 uogonek uring v w y] -47;
+    enum pos @kernUpperVY @kernUpperA -58;
+    enum pos [V uni1E7C uni1E7E] @kernLowerRound -46;
+    enum pos @kernUpperVY [abreve acircumflex adieresis amacron atilde ebreve ecaron ecircumflex
+        edieresis emacron obreve ocircumflex odieresis omacron otilde uni01CE uni01D2 uni1EBD] -42;
+    enum pos @kernUpperVWY @kernPunctuation -64;
+    enum pos [V W Y] ellipsis -53;
+    enum pos @kernUpperVWY [i iogonek m n p r u uacute ubreve ucircumflex udieresis ugrave uhorn umacron
+        uni0146 uni0157 uni01D4 uni1E2D uni1E43 uni1E47 uni1E49 uni1E4B uni1E5B uni1E5F uni1E75 uni1E77
+        uni1ECB uni1EE5 uni1EF1 uogonek uring utilde] -21;
+    enum pos [W Wacute Wcircumflex Wdieresis Wgrave uni1E86 uni1E88] [a aacute abreve acircumflex
+        adieresis agrave amacron aogonek aring atilde c ccedilla d e eacute ebreve ecaron ecircumflex
+        edieresis egrave emacron eogonek g o oacute obreve ocircumflex odieresis ograve ohorn omacron
+        otilde q s scedilla uni0123 uni01CE uni01D2 uni01EB uni0219 uni0229 uni1E0D uni1E0F uni1E11
+        uni1E13 uni1E19 uni1E1B uni1E63 uni1EA1 uni1EB9 uni1EBD uni1ECD uni1EE3] -31;
+    enum pos [X uni1E8A uni1E8C] @kernUpperVWY -13;
+    enum pos [Y Yacute Ycircumflex Ydieresis Ygrave uni0232 uni1E8E uni1EF4 uni1EF6 uni1EF8]
+        @kernLowerRound -72;
+    enum pos [a aacute abreve acircumflex adieresis agrave amacron aogonek aring aringacute atilde
+        uni01CE uni01DF uni01E1 uni0227 uni1EA1 uni1EA3 uni1EA5 uni1EA7 uni1EA9 uni1EAB uni1EAD uni1EAF
+        uni1EB1 uni1EB3 uni1EB5 uni1EB7] @kernLowerVWY -7;
+    enum pos [b p uni1E03 uni1E05 uni1E07 uni1E55 uni1E57] [uni0233 uni1E7D uni1E7F uni1E87 uni1E89
+        uni1E8B uni1E8D uni1E8F uni1E98 uni1E99 uni1EF5 uni1EF7 uni1EF9 v w wacute wcircumflex wdieresis
+        wgrave x y yacute ycircumflex ydieresis ygrave] -14;
+    enum pos [c cacute ccaron ccedilla ccircumflex cdotaccent uni1E09] [e eacute ebreve ecaron
+        ecircumflex edieresis edotaccent egrave emacron eogonek o oacute obreve ocircumflex odieresis
+        ograve ohorn ohungarumlaut omacron otilde uni01D2 uni01EB uni01ED uni0229 uni022B uni022D uni022F
+        uni0231 uni1E15 uni1E17 uni1E19 uni1E1B uni1E1D uni1E4D uni1E4F uni1E51 uni1E53 uni1EB9 uni1EBB
+        uni1EBD uni1EBF uni1EC1 uni1EC3 uni1EC5 uni1EC7 uni1ECD uni1ECF uni1ED1 uni1ED3 uni1ED5 uni1ED7
+        uni1ED9 uni1EDB uni1EDD uni1EDF uni1EE1 uni1EE3] -9;
+    enum pos @kernLowerF [a aogonek c ccedilla d e eogonek o ohorn uni01EB uni0229 uni1E0D uni1E0F
+        uni1E11 uni1E13 uni1E19 uni1E1B uni1EA1 uni1EB9 uni1ECD uni1EE3] -9;
+    enum pos [k uni0137 uni01E9 uni1E31 uni1E33 uni1E35] [a aacute abreve acircumflex adieresis agrave
+        amacron aogonek aring aringacute atilde c cacute ccaron ccedilla ccircumflex cdotaccent e eacute
+        ebreve ecaron ecircumflex edieresis edotaccent egrave emacron eogonek o oacute obreve ocircumflex
+        odieresis ograve ohorn ohungarumlaut omacron otilde uni01CE uni01D2 uni01DF uni01E1 uni01EB
+        uni01ED uni0227 uni0229 uni022B uni022D uni022F uni0231 uni1E09 uni1E15 uni1E17 uni1E19 uni1E1B
+        uni1E1D uni1E4D uni1E4F uni1E51 uni1E53 uni1EA1 uni1EA3 uni1EA5 uni1EA7 uni1EA9 uni1EAB uni1EAD
+        uni1EAF uni1EB1 uni1EB3 uni1EB5 uni1EB7 uni1EB9 uni1EBB uni1EBD uni1EBF uni1EC1 uni1EC3 uni1EC5
+        uni1EC7 uni1ECD uni1ECF uni1ED1 uni1ED3 uni1ED5 uni1ED7 uni1ED9 uni1EDB uni1EDD uni1EDF uni1EE1
+        uni1EE3] -20;
+    pos quotedblbase J -20;
+    pos quotedblbase V -36;
+    enum pos [quotedblleft quoteleft quoteright uni02BC] @kernUpperA -50;
+    enum pos quotesingle [A Aacute Abreve Acircumflex Adieresis Agrave Amacron Aogonek Aring Aringacute
+        Atilde] -50;
+    enum pos [r racute rcaron uni0157 uni0233 uni1E59 uni1E5B uni1E5D uni1E5F uni1E7D uni1E7F uni1E87
+        uni1E89 uni1E8F uni1E98 uni1E99 uni1EF5 uni1EF7 uni1EF9 v w wacute wcircumflex wdieresis wgrave y
+        yacute ycircumflex ydieresis ygrave] [a aacute abreve acircumflex adieresis agrave amacron
+        aogonek aring aringacute atilde c cacute ccaron ccedilla ccircumflex cdotaccent d dcaron e eacute
+        ebreve ecaron ecircumflex edieresis edotaccent egrave emacron eogonek g gbreve gcaron gcircumflex
+        gdotaccent o oacute obreve ocircumflex odieresis ograve ohorn ohungarumlaut omacron otilde q
+        uni0123 uni01CE uni01D2 uni01DF uni01E1 uni01EB uni01ED uni01F5 uni0227 uni0229 uni022B uni022D
+        uni022F uni0231 uni1E09 uni1E0B uni1E0D uni1E0F uni1E11 uni1E13 uni1E15 uni1E17 uni1E19 uni1E1B
+        uni1E1D uni1E21 uni1E4D uni1E4F uni1E51 uni1E53 uni1EA1 uni1EA3 uni1EA5 uni1EA7 uni1EA9 uni1EAB
+        uni1EAD uni1EAF uni1EB1 uni1EB3 uni1EB5 uni1EB7 uni1EB9 uni1EBB uni1EBD uni1EBF uni1EC1 uni1EC3
+        uni1EC5 uni1EC7 uni1ECD uni1ECF uni1ED1 uni1ED3 uni1ED5 uni1ED7 uni1ED9 uni1EDB uni1EDD uni1EDF
+        uni1EE1 uni1EE3] -14;
+    enum pos @kernLowerR @kernPunctuation -41;
+    enum pos @kernLowerR [u uacute ubreve ucircumflex udieresis ugrave uhorn uhungarumlaut umacron
+        uni01D4 uni01D6 uni01D8 uni01DA uni01DC uni1E75 uni1E77 uni1E79 uni1E7B uni1EE5 uni1EE7 uni1EE9
+        uni1EEB uni1EED uni1EEF uni1EF1 uogonek uring utilde] -5;
+    enum pos [t tcaron uni0163 uni021B uni1E6B uni1E6D uni1E6F uni1E71 uni1E97] [c cacute ccaron ccedilla
+        ccircumflex cdotaccent e eacute ebreve ecaron ecircumflex edieresis edotaccent egrave emacron
+        eogonek o oacute obreve ocircumflex odieresis ograve ohorn ohungarumlaut omacron otilde uni01D2
+        uni01EB uni01ED uni0229 uni022B uni022D uni022F uni0231 uni1E09 uni1E15 uni1E17 uni1E19 uni1E1B
+        uni1E1D uni1E4D uni1E4F uni1E51 uni1E53 uni1EB9 uni1EBB uni1EBD uni1EBF uni1EC1 uni1EC3 uni1EC5
+        uni1EC7 uni1ECD uni1ECF uni1ED1 uni1ED3 uni1ED5 uni1ED7 uni1ED9 uni1EDB uni1EDD uni1EDF uni1EE1
+        uni1EE3] -8;
+    enum pos @kernLowerVWY @kernPunctuation -43;
+    enum pos uni1E1E [a aogonek e eogonek o ohorn r uni0157 uni01EB uni0229 uni1E19 uni1E1B uni1E5B
+        uni1E5F uni1EA1 uni1EB9 uni1ECD uni1EE3] -24;
+    enum pos [uni1E54 uni1E56] [a aogonek e eogonek o ohorn uni01EB uni0229 uni1E19 uni1E1B uni1EA1
+        uni1EB9 uni1ECD uni1EE3] -20;
+    enum pos [uni1E8B uni1E8D x] [e eacute ebreve ecaron ecircumflex edieresis edotaccent egrave emacron
+        eogonek o oacute obreve ocircumflex odieresis ograve ohorn ohungarumlaut omacron otilde uni01D2
+        uni01EB uni01ED uni0229 uni022B uni022D uni022F uni0231 uni1E15 uni1E17 uni1E19 uni1E1B uni1E1D
+        uni1E4D uni1E4F uni1E51 uni1E53 uni1EB9 uni1EBB uni1EBD uni1EBF uni1EC1 uni1EC3 uni1EC5 uni1EC7
+        uni1ECD uni1ECF uni1ED1 uni1ED3 uni1ED5 uni1ED7 uni1ED9 uni1EDB uni1EDD uni1EDF uni1EE1 uni1EE3]
+        -14;
+} kern;
+
+feature kern {
+    lookupflag IgnoreMarks;
+    enum pos @kernUpperA @kernUpperA 8;
+    enum pos @kernUpperA [C Cacute Ccaron Ccedilla Ccircumflex Cdotaccent G Gbreve Gcaron Gcircumflex
+        Gdotaccent O Oacute Obreve Ocircumflex Odieresis Ograve Ohorn Ohungarumlaut Omacron Otilde Q
+        uni0122 uni01D1 uni01EA uni01EC uni01F4 uni022A uni022C uni022E uni0230 uni1E08 uni1E20 uni1E4C
+        uni1E4E uni1E50 uni1E52 uni1ECC uni1ECE uni1ED0 uni1ED2 uni1ED4 uni1ED6 uni1ED8 uni1EDA uni1EDC
+        uni1EDE uni1EE0 uni1EE2] -18;
+    enum pos @kernUpperA [T Tcaron V Y Yacute Ycircumflex Ydieresis Ygrave uni0162 uni021A uni0232
+        uni1E6A uni1E6C uni1E6E uni1E70 uni1E7C uni1E7E uni1E8E uni1EF4 uni1EF6 uni1EF8] -56;
+    enum pos @kernUpperA [W Wacute Wcircumflex Wdieresis Wgrave uni1E86 uni1E88] -37;
+    enum pos @kernUpperA [quotedblright quoteright uni02BC] -50;
+    enum pos Aogonek @kernLowerJ 44;
+    enum pos [Aogonek Eogonek] jcircumflex 6;
+    enum pos [Aogonek Eogonek] uni01F0 -47;
+    enum pos Eogonek @kernLowerJ 38;
+    enum pos [O Oacute Obreve Ocircumflex Odieresis Ograve Ohungarumlaut Omacron Otilde uni01D1 uni01EA
+        uni01EC uni022A uni022C uni022E uni0230 uni1E4C uni1E4E uni1E50 uni1E52 uni1ECC uni1ECE uni1ED0
+        uni1ED2 uni1ED4 uni1ED6 uni1ED8] [A Aacute Abreve Acircumflex Adieresis Agrave Amacron Aogonek
+        Aring Aringacute Atilde V X Y Yacute Ycircumflex Ydieresis Ygrave uni01CD uni01DE uni01E0 uni0226
+        uni0232 uni1E7C uni1E7E uni1E8A uni1E8C uni1E8E uni1EA0 uni1EA2 uni1EA4 uni1EA6 uni1EA8 uni1EAA
+        uni1EAC uni1EAE uni1EB0 uni1EB2 uni1EB4 uni1EB6 uni1EF4 uni1EF6 uni1EF8 uni212B] -17;
+    enum pos [Ohorn uni1EDA uni1EDC uni1EDE uni1EE0 uni1EE2] [A Aacute Abreve Acircumflex Adieresis
+        Agrave Amacron Aogonek Aring Aringacute Atilde X uni01CD uni01DE uni01E0 uni0226 uni1E8A uni1E8C
+        uni1EA0 uni1EA2 uni1EA4 uni1EA6 uni1EA8 uni1EAA uni1EAC uni1EAE uni1EB0 uni1EB2 uni1EB4 uni1EB6
+        uni212B] -17;
+    enum pos [Ohorn uni1EDA uni1EDC uni1EDE uni1EE0 uni1EE2] @kernUpperVY -11;
+    enum pos @kernUpperP [f t uni0163 uni021B uni1E6D uni1E6F uni1E71] 10;
+    enum pos @kernUpperVWY @kernUpperVWY 9;
+    enum pos aogonek @kernLowerJ 34;
+    enum pos [backslash bar brokenbar questiondown underscore uni2081 uni2084 uni208E uni27E8]
+        @kernLowerJ 24;
+    enum pos [bracketright uni1E2C] @kernLowerJ 30;
+    enum pos @kernLowerF [V W Wacute Wcircumflex Wdieresis Wgrave Y Yacute Ycircumflex Ydieresis Ygrave f
+        i uni0232 uni1E2D uni1E7C uni1E7E uni1E86 uni1E88 uni1E8E uni1EF4 uni1EF6 uni1EF8] 14;
+    enum pos [f longs uni1E1F uni1E9B uniFB00] [iacute ibreve icircumflex idieresis igrave imacron
+        iogonek itilde rcaron uni01D0 uni1E2F uni1EC9 uni1ECB] 12;
+    enum pos @kernLowerF j 18;
+    enum pos iogonek @kernLowerJ 46;
+    pos iogonek jcircumflex 10;
+    pos iogonek uni01F0 -43;
+    enum pos iogonek.nd @kernLowerJ 62;
+    pos iogonek.nd jcircumflex 24;
+    pos iogonek.nd uni01F0 -29;
+    enum pos itildebelow.nd @kernLowerJ 35;
+    pos itildebelow.nd jcircumflex 16;
+    pos itildebelow.nd uni01F0 -37;
+    enum pos @kernLowerO [hyphen period uni2010 uni2011] -18;
+    enum pos @kernLowerO [t tcaron uni0163 uni021B uni1E6B uni1E6D uni1E6F uni1E71 uni1E97] -6;
+    enum pos @kernLowerO [uni0233 uni1E7D uni1E7F uni1E87 uni1E89 uni1E8B uni1E8D uni1E8F uni1E98 uni1E99
+        uni1EF5 uni1EF7 uni1EF9 v w wacute wcircumflex wdieresis wgrave x y yacute ycircumflex ydieresis
+        ygrave] -14;
+    enum pos @kernWideBeforeJ @kernLowerJ 50;
+    enum pos @kernWideBeforeJ jcircumflex 22;
+    enum pos @kernWideBeforeJ uni01F0 -31;
+    enum pos q [j jcircumflex uni0237] 28;
+    pos q uni01F0 -25;
+    enum pos @kernLowerR @kernLowerF 10;
+    enum pos @kernLowerR [i iacute ibreve icircumflex idieresis igrave imacron iogonek itilde j
+        jcircumflex uni01D0 uni1E2D uni1E2F uni1EC9 uni1ECB] 17;
+    enum pos @kernLowerR [m t tcaron uni0163 uni021B uni1E3F uni1E41 uni1E43 uni1E6B uni1E6D uni1E6F
+        uni1E71 uni1E97] 5;
+    enum pos @kernLowerR [n nacute ncaron ntilde uni0146 uni01F9 uni1E45 uni1E47 uni1E49 uni1E4B] 7;
+    enum pos @kernLowerR uni01F0 -36;
+    enum pos [r racute rcaron uni0157 uni1E59 uni1E5B uni1E5D uni1E5F uni1E7D uni1E7F v] [uni0233 uni1E8F
+        uni1E99 uni1EF5 uni1EF7 uni1EF9 y yacute ycircumflex ydieresis ygrave] 6;
+    enum pos [uni01E5 uni1E2D uni1E39 uni1E3B uni1E3D] [j jcircumflex uni0237] 74;
+    enum pos [uni01E5 uni1E2D uni1E3B uni1E3D] uni01F0 -27;
+    enum pos @kernLowerVWY [f t tcaron uni0163 uni021B uni1E1F uni1E6B uni1E6D uni1E6F uni1E71 uni1E97]
+        9;
+    enum pos uni0256 @kernLowerJ 28;
+    enum pos uni1E6F @kernLowerJ 14;
+    enum pos uni1E71 @kernLowerJ 52;
+    enum pos uogonek @kernLowerJ 26;
+} kern;

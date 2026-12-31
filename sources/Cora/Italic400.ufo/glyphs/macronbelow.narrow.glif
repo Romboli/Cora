@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="macronbelow.narrow" format="2">
+  <outline>
+    <contour>
+      <point x="-87.82" y="-108.0" type="line"/>
+      <point x="-77.59" y="-46.0" type="line"/>
+      <point x="62.41" y="-46.0" type="line"/>
+      <point x="52.18" y="-108.0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="triagup" format="2">
+  <advance width="612"/>
+  <unicode hex="25B2"/>
+  <outline>
+    <contour>
+      <point x="531.579400100708" y="88.36000061035156" type="line"/>
+      <point x="27.579400100708014" y="88.36000061035156" type="line"/>
+      <point x="355.255" y="547.0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

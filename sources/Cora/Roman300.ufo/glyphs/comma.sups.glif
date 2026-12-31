@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="comma.sups" format="2">
+  <advance width="144"/>
+  <outline>
+    <contour>
+      <point x="45.160000000000004" y="350.0" type="line"/>
+      <point x="101.89" y="350.0" type="line"/>
+      <point x="101.89" y="302.42" type="line"/>
+      <point x="65.28999999999999" y="221.29000000000002" type="line"/>
+      <point x="29.910000000000004" y="221.29000000000002" type="line"/>
+      <point x="53.7" y="289.0" type="line"/>
+      <point x="45.160000000000004" y="289.0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

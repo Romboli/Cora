@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni01CF" format="2">
+  <advance width="417"/>
+  <unicode hex="01CF"/>
+  <outline>
+    <contour>
+      <point x="44.216800689697266" y="672.0" type="line"/>
+      <point x="372.783203125" y="672.0" type="line"/>
+      <point x="372.783203125" y="553.315673828125" type="line"/>
+      <point x="289.4552001953125" y="553.315673828125" type="line"/>
+      <point x="289.4552001953125" y="118.6843490600586" type="line"/>
+      <point x="372.783203125" y="118.6843490600586" type="line"/>
+      <point x="372.783203125" y="0.0" type="line"/>
+      <point x="44.216800689697266" y="0.0" type="line"/>
+      <point x="44.216800689697266" y="118.6843490600586" type="line"/>
+      <point x="127.5447998046875" y="118.6843490600586" type="line"/>
+      <point x="127.5447998046875" y="553.315673828125" type="line"/>
+      <point x="44.216800689697266" y="553.315673828125" type="line"/>
+    </contour>
+    <contour>
+      <point x="53.5" y="866.0" type="line"/>
+      <point x="142.5" y="866.0" type="line"/>
+      <point x="208.5" y="801.0" type="line"/>
+      <point x="274.5" y="866.0" type="line"/>
+      <point x="363.5" y="866.0" type="line"/>
+      <point x="263.5" y="726.0" type="line"/>
+      <point x="153.5" y="726.0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

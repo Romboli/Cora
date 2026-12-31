@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="racute" format="2">
+  <advance width="372"/>
+  <unicode hex="0155"/>
+  <outline>
+    <contour>
+      <point x="21.0" y="0.0" type="line"/>
+      <point x="103.17000000000002" y="498.0" type="line"/>
+      <point x="184.17000000000002" y="498.0" type="line"/>
+      <point x="167.69" y="386.0" type="line"/>
+      <point x="196.92000000000002" y="448.0"/>
+      <point x="241.87" y="478.0" type="qcurve" smooth="yes"/>
+      <point x="286.82" y="508.0"/>
+      <point x="340.985" y="509.0" type="qcurve" smooth="yes"/>
+      <point x="398.985" y="509.0" type="line"/>
+      <point x="329.795" y="423.0" type="line"/>
+      <point x="311.795" y="423.0" type="line" smooth="yes"/>
+      <point x="272.795" y="423.0"/>
+      <point x="238.995" y="403.0" type="qcurve" smooth="yes"/>
+      <point x="205.195" y="383.0"/>
+      <point x="181.0125" y="342.5" type="qcurve" smooth="yes"/>
+      <point x="156.83" y="302.0"/>
+      <point x="147.755" y="247.0" type="qcurve" smooth="yes"/>
+      <point x="107.0" y="0.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="276.995" y="703.0" type="line"/>
+      <point x="367.995" y="703.0" type="line"/>
+      <point x="220.89499999999998" y="563.0" type="line"/>
+      <point x="158.895" y="563.0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

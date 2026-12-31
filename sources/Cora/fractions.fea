@@ -1,0 +1,117 @@
+@num = [zero.num one.num two.num three.num four.num five.num six.num seven.num eight.num nine.num];
+@den = [zero.den one.den two.den three.den four.den five.den six.den seven.den eight.den nine.den];
+@fig = [zero one two three four five six seven eight nine];
+@bars = [slash fraction];
+@proportional = [zero.prop one.prop two.prop three.prop four.prop five.prop six.prop seven.prop
+    eight.prop nine.prop];
+@amountSpace = [space uni00A0 uni202F uni2009 uni2007];
+@amountDigit = [@fig @proportional];
+@groupSep = [@amountSpace quoteright quotesingle];
+@rate = [percent perthousand];
+@separator = [period comma];
+@nextAmount = [@bars @rate];
+
+# HarfBuzz may apply frac only to the digits touching U+2044. Inspect the
+# surrounding text without substituting spaces or changing their advances.
+feature frac {
+    # Proportional glyphs temporarily protect digits in prices, groups and dates.
+    lookup decimalStart {
+        ignore sub @amountDigit @amountSpace @fig' @fig @fig @fig,
+                 @amountDigit @amountDigit @amountDigit @amountDigit @amountSpace @fig' @fig @fig
+                     @nextAmount,
+                 @bars @amountDigit @amountSpace @fig' @fig @fig @nextAmount,
+                 @bars @amountDigit @amountDigit @amountSpace @fig' @fig @fig @nextAmount,
+                 @bars @amountDigit @amountDigit @amountDigit @amountSpace @fig' @fig @fig @nextAmount;
+        sub @amountDigit @groupSep @fig' @fig @fig by @proportional;
+        sub @fig @separator @fig' by @proportional;
+        sub @proportional [@separator @bars] @fig' by @proportional;
+        sub @proportional @fig' by @proportional;
+    } decimalStart;
+
+    # A new fraction, rate or decimal amount has its own boundary. Match
+    # the decimal separator once, regardless of the number of decimal places.
+    lookup groupEnd {
+        ignore sub @fig' @amountSpace @amountDigit @amountDigit @amountDigit @amountDigit,
+                 @fig' @amountSpace @amountDigit @amountDigit @amountDigit @amountSpace @rate,
+                 @fig' @amountSpace @amountDigit @amountDigit @amountDigit @separator @amountDigit,
+                 @amountDigit @amountDigit @amountDigit @fig' @amountSpace @amountDigit @amountDigit
+                     @amountDigit @nextAmount,
+                 @bars @fig' @amountSpace @amountDigit @amountDigit @amountDigit @nextAmount,
+                 @bars @amountDigit @fig' @amountSpace @amountDigit @amountDigit @amountDigit
+                     @nextAmount,
+                 @bars @amountDigit @amountDigit @fig' @amountSpace @amountDigit @amountDigit
+                     @amountDigit @nextAmount;
+        sub @fig' @groupSep @amountDigit @amountDigit @amountDigit by @proportional;
+    } groupEnd;
+    lookup decimalEnd {
+        rsub @fig' @separator @amountDigit by @proportional;
+    } decimalEnd;
+    lookup decimalLeft {
+        rsub @fig' [@separator @bars] @proportional by @proportional;
+        rsub @fig' @proportional by @proportional;
+    } decimalLeft;
+    lookup trail {
+        sub @fig @bars @fig' by @den;
+        sub @den @bars @fig' by @den;
+        sub @den @fig' by @den;
+    } trail;
+    lookup middle {
+        rsub @den' @bars @den by @num;
+        rsub @den' @bars @num by @num;
+        rsub @den' @num by @num;
+    } middle;
+    lookup slashpart {
+        sub @fig @bars' @den by fraction.compact;
+    } slashpart;
+    lookup guardtail {
+        sub @num by @proportional;
+    } guardtail;
+    lookup guardlast {
+        sub @bars @den' by @proportional;
+        sub @proportional @den' by @proportional;
+    } guardlast;
+    lookup guardhead {
+        rsub @fig' @bars @proportional by @proportional;
+        rsub @fig' @proportional by @proportional;
+    } guardhead;
+    lookup restore {
+        sub @den by @fig;
+    } restore;
+    lookup numeratorpart {
+        rsub @fig' fraction.compact by @num;
+        rsub @fig' @num by @num;
+    } numeratorpart;
+    lookup denominatorpart {
+        sub fraction.compact @fig' by @den;
+        sub @den @fig' by @den;
+    } denominatorpart;
+} frac;
+feature numr {
+    sub @fig by @num;
+} numr;
+feature dnom {
+    sub @fig by @den;
+} dnom;
+feature frac {
+    sub @proportional by @fig;
+} frac;
+feature frac {
+    sub onequarter by one.num fraction.compact four.den;
+    sub onehalf by one.num fraction.compact two.den;
+    sub threequarters by three.num fraction.compact four.den;
+    sub uni2150 by one.num fraction.compact seven.den;
+    sub uni2151 by one.num fraction.compact nine.den;
+    sub uni2152 by one.num fraction.compact one.den zero.den;
+    sub onethird by one.num fraction.compact three.den;
+    sub twothirds by two.num fraction.compact three.den;
+    sub uni2155 by one.num fraction.compact five.den;
+    sub uni2156 by two.num fraction.compact five.den;
+    sub uni2157 by three.num fraction.compact five.den;
+    sub uni2158 by four.num fraction.compact five.den;
+    sub uni2159 by one.num fraction.compact six.den;
+    sub uni215A by five.num fraction.compact six.den;
+    sub oneeighth by one.num fraction.compact eight.den;
+    sub threeeighths by three.num fraction.compact eight.den;
+    sub fiveeighths by five.num fraction.compact eight.den;
+    sub seveneighths by seven.num fraction.compact eight.den;
+} frac;

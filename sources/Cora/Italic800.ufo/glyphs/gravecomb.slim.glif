@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="gravecomb.slim" format="2">
+  <outline>
+    <contour>
+      <point x="87.39999389648438" y="0.0" type="line"/>
+      <point x="-2.819355010986328" y="0.0" type="line"/>
+      <point x="-64.30000152587891" y="140.0" type="line"/>
+      <point x="53.17311820983887" y="140.0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

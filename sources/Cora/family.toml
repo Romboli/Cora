@@ -1,0 +1,38 @@
+[family]
+name = "Romboli Cora"
+version = "1.123"
+designer = "Romboli"
+
+[googlefonts]
+category = "SANS_SERIF"
+subsets = ["latin", "latin-ext", "menu", "vietnamese"]
+# Local staging fixture. The catalogue assigns its own publication date.
+staging_date = "2026-12-27"
+
+[auxiliary_review]
+ach_Latn = "Check the hook against local print samples."
+apd_Latn = "Distinguish both transliteration signs from quotation marks. The double macron below is included."
+buc_Latn = "Check stroke placement in both cases."
+buw_Latn = "Verify Latin beta forms separately from Greek beta."
+dzg_Latn = "Check bar height and distinction from I."
+gl_Latn = "Establish where the phonetic alphabet is needed."
+gwd_Latn = "Check the two opposing consonant forms in context."
+lkt_Latn = "Verify the historic spelling and descending leg."
+lom_Latn = "Check the top bar against printed B variants."
+luo_Latn = "Confirm local orthographic usage of hooked T."
+mdt_Latn = "Review the three letter pairs together. Diaeresis below is included."
+nus_Latn = "Check use in older texts and modern alternatives."
+puu_Latn = "Verify preferred Latin beta proportions."
+rif_Latn = "Check inverted breve placement over R and reversed ezh forms. The combining inverted breve is included."
+sba_Latn = "Check turned E and barred I in running text."
+sms_Latn = "Check spacing of modifier signs separately from combining accents."
+tcd_Latn = "Validate vowel contrasts in both cases. Both requested tone marks are included."
+tsb_Latn = "Check height and spacing in transliteration."
+wdt_Latn = "Verify proportions of the single OU letter."
+xsm_Latn = "Compare the three vowel pairs with existing vowels."
+
+[editorial]
+paragraphs = [
+    "A name may appear on a building, in a mobile navigation bar and at the bottom of an invoice. {name} is a Brazilian sans serif designed for all three settings. Circular bowls meet square details. A curved foot distinguishes the lowercase l from the capital I.",
+    "The family takes its name from Brazilian poet Cora Coralina. Its first reading proofs were written in Brazilian Portuguese, with close attention to accents, currency and long passages of text. The upright and italic designs share a two-storey a and a closed, slashed zero. Tabular figures align columns of currency, while proportional figures follow the rhythm of prose.",
+]

@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="iogonek.nd" format="2">
+  <advance width="225"/>
+  <outline>
+    <contour>
+      <point x="29.0" y="0.0" type="line"/>
+      <point x="111.17000000000002" y="498.0" type="line"/>
+      <point x="196.17000000000002" y="498.0" type="line"/>
+      <point x="114.0" y="0.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="65.935" y="39.0" type="qcurve"/>
+      <point x="122.935" y="39.0" type="line"/>
+      <point x="-38.32" y="-108.0"/>
+      <point x="113.62" y="-72.0" type="qcurve"/>
+      <point x="118.69999999999999" y="-120.0" type="line"/>
+      <point x="-121.705" y="-177.0"/>
+    </contour>
+  </outline>
+</glyph>

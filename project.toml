@@ -1,0 +1,9 @@
+[project]
+collection = "Cora"
+default_family = "Cora"
+manufacturer = "Romboli"
+vendor = "RMBL"
+repository = "https://github.com/Romboli/Cora"
+website = "https://romboli.com"
+license = "OFL-1.1"
+copyright_year = 2026

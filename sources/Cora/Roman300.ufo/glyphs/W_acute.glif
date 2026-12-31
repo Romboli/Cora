@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Wacute" format="2">
+  <advance width="944"/>
+  <unicode hex="1E82"/>
+  <outline>
+    <contour>
+      <point x="29.94524383544922" y="672.0" type="qcurve" smooth="yes"/>
+      <point x="101.27641296386719" y="672.0" type="line" smooth="yes"/>
+      <point x="105.23480987548828" y="672.0"/>
+      <point x="106.22441101074219" y="668.9409790039062" type="qcurve" smooth="yes"/>
+      <point x="262.6044006347656" y="119.80333709716797" type="line"/>
+      <point x="433.85931396484375" y="668.9409790039062" type="line" smooth="yes"/>
+      <point x="434.84893798828125" y="672.0"/>
+      <point x="437.8177185058594" y="672.0" type="qcurve" smooth="yes"/>
+      <point x="507.1646423339844" y="672.0" type="line" smooth="yes"/>
+      <point x="510.1334533691406" y="672.0"/>
+      <point x="511.123046875" y="668.9409790039062" type="qcurve" smooth="yes"/>
+      <point x="681.3954467773438" y="120.84801483154297" type="line"/>
+      <point x="836.7937622070312" y="668.9409790039062" type="line" smooth="yes"/>
+      <point x="837.7833862304688" y="672.0"/>
+      <point x="841.7417602539062" y="672.0" type="qcurve" smooth="yes"/>
+      <point x="914.0547485351562" y="672.0" type="line" smooth="yes"/>
+      <point x="916.033935546875" y="672.0"/>
+      <point x="917.518310546875" y="670.9803466796875" type="qcurve" smooth="yes"/>
+      <point x="919.0027465820312" y="669.960693359375"/>
+      <point x="919.0027465820312" y="667.9213256835938" type="qcurve"/>
+      <point x="919.0027465820312" y="667.9213256835938"/>
+      <point x="919.0027465820312" y="666.9016723632812" type="qcurve"/>
+      <point x="730.7295532226562" y="3.058995008468628" type="line" smooth="yes"/>
+      <point x="729.7399291992188" y="0.0"/>
+      <point x="725.7815551757812" y="0.0" type="qcurve" smooth="yes"/>
+      <point x="643.65087890625" y="0.0" type="line" smooth="yes"/>
+      <point x="639.6925048828125" y="0.0"/>
+      <point x="638.702880859375" y="3.058995008468628" type="qcurve" smooth="yes"/>
+      <point x="471.49847412109375" y="538.1812744140625" type="line"/>
+      <point x="305.286376953125" y="3.058995008468628" type="line" smooth="yes"/>
+      <point x="304.2967529296875" y="0.0"/>
+      <point x="300.33837890625" y="0.0" type="qcurve" smooth="yes"/>
+      <point x="218.21844482421875" y="0.0" type="line" smooth="yes"/>
+      <point x="214.2600555419922" y="0.0"/>
+      <point x="213.27044677734375" y="3.058995008468628" type="qcurve" smooth="yes"/>
+      <point x="24.997243881225586" y="666.9016723632812" type="line"/>
+      <point x="24.997243881225586" y="668.9409790039062"/>
+      <point x="25.98684310913086" y="670.470458984375" type="qcurve" smooth="yes"/>
+      <point x="26.976442337036133" y="672.0"/>
+      <point x="28.955642700195312" y="672.0" type="qcurve"/>
+      <point x="28.955642700195312" y="672.0"/>
+    </contour>
+    <contour>
+      <point x="489.0" y="866.0" type="line"/>
+      <point x="570.0" y="866.0" type="line"/>
+      <point x="436.0" y="726.0" type="line"/>
+      <point x="384.0" y="726.0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

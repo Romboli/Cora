@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hookabovecomb" format="2">
+  <unicode hex="0309"/>
+  <outline>
+    <contour>
+      <point x="-75.0" y="103.0" type="line"/>
+      <point x="-53.0" y="155.0"/>
+      <point x="10.0" y="155.0" type="qcurve" smooth="yes"/>
+      <point x="46.619140625" y="154.2421875"/>
+      <point x="64.8984375" y="138.15625" type="qcurve" smooth="yes"/>
+      <point x="83.177734375" y="122.0703125"/>
+      <point x="84.6875" y="99.75" type="qcurve" smooth="yes"/>
+      <point x="86.197265625" y="77.4296875"/>
+      <point x="72.5078125" y="57.96875" type="qcurve" smooth="yes"/>
+      <point x="58.818359375" y="38.5078125"/>
+      <point x="31.5" y="31.0" type="qcurve"/>
+      <point x="22.5" y="0.0" type="line"/>
+      <point x="-21.5" y="0.0" type="line"/>
+      <point x="-21.0" y="54.0" type="line"/>
+      <point x="4.3515625" y="63.203125"/>
+      <point x="17.09375" y="73.8125" type="qcurve" smooth="yes"/>
+      <point x="29.8359375" y="84.421875"/>
+      <point x="31.75" y="94.0" type="qcurve" smooth="yes"/>
+      <point x="33.6640625" y="103.578125"/>
+      <point x="26.53125" y="109.6875" type="qcurve" smooth="yes"/>
+      <point x="19.3984375" y="115.796875"/>
+      <point x="5.0" y="116.0" type="qcurve" smooth="yes"/>
+      <point x="-17.0" y="116.0"/>
+      <point x="-26.0" y="88.5" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

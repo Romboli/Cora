@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0307.stack" format="2">
+  <outline>
+    <contour>
+      <point x="-46.869998931884766" y="0.0" type="line"/>
+      <point x="-32.841699485778804" y="85.0199966430664" type="line"/>
+      <point x="60.89829837799073" y="85.0199966430664" type="line"/>
+      <point x="46.869998931884766" y="0.0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

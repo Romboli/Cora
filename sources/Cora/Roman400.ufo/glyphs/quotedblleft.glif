@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="quotedblleft" format="2">
+  <advance width="394"/>
+  <unicode hex="201C"/>
+  <outline>
+    <contour>
+      <point x="158.0" y="465.0" type="line"/>
+      <point x="55.0" y="465.0" type="line"/>
+      <point x="55.0" y="543.0" type="line"/>
+      <point x="125.0" y="676.0" type="line"/>
+      <point x="183.0" y="676.0" type="line"/>
+      <point x="144.0" y="565.0" type="line"/>
+      <point x="158.0" y="565.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="330.0" y="465.0" type="line"/>
+      <point x="227.0" y="465.0" type="line"/>
+      <point x="227.0" y="543.0" type="line"/>
+      <point x="297.0" y="676.0" type="line"/>
+      <point x="355.0" y="676.0" type="line"/>
+      <point x="316.0" y="565.0" type="line"/>
+      <point x="330.0" y="565.0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

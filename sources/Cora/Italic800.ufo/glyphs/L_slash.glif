@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Lslash" format="2">
+  <advance width="704"/>
+  <unicode hex="0141"/>
+  <outline>
+    <contour>
+      <point x="181.45679748535156" y="672.0" type="qcurve" smooth="yes"/>
+      <point x="331.90960205078125" y="672.0" type="line" smooth="yes"/>
+      <point x="333.99279296875" y="672.0"/>
+      <point x="335.4020245361328" y="671.0716552734375" type="qcurve" smooth="yes"/>
+      <point x="336.81124603271485" y="670.1432495117188"/>
+      <point x="336.50488220214845" y="668.2864990234375" type="qcurve" smooth="yes"/>
+      <point x="246.4332601547241" y="122.39788055419922" type="line"/>
+      <point x="623.4924642562867" y="122.39788055419922" type="line" smooth="yes"/>
+      <point x="625.5756551742554" y="122.39788055419922"/>
+      <point x="626.9082589721679" y="121.00531005859375" type="qcurve" smooth="yes"/>
+      <point x="628.2409225463867" y="119.61273193359375"/>
+      <point x="628.0877393722534" y="118.6843490600586" type="qcurve" smooth="yes"/>
+      <point x="609.117553883791" y="3.7135279178619385" type="line" smooth="yes"/>
+      <point x="608.8111878305674" y="1.8567639589309692"/>
+      <point x="607.0955658391118" y="0.9283819794654846" type="qcurve" smooth="yes"/>
+      <point x="605.3800048828125" y="0.0"/>
+      <point x="603.2968139648438" y="0.0" type="qcurve" smooth="yes"/>
+      <point x="70.57679748535156" y="0.0" type="line" smooth="yes"/>
+      <point x="68.49359893798828" y="0.0"/>
+      <point x="67.08438114672899" y="0.9283819794654846" type="qcurve" smooth="yes"/>
+      <point x="65.67517098486424" y="1.8567639589309692"/>
+      <point x="65.98153703808785" y="3.7135279178619385" type="qcurve" smooth="yes"/>
+      <point x="175.63607727050783" y="668.2864990234375" type="line" smooth="yes"/>
+      <point x="175.94244110107422" y="670.1432495117188"/>
+      <point x="177.65802124023438" y="671.0716552734375" type="qcurve" smooth="yes"/>
+      <point x="179.37359893798828" y="672.0"/>
+    </contour>
+    <contour>
+      <point x="21.883101882934575" y="282.35772705078125" type="line"/>
+      <point x="614.1531021118165" y="476.35772705078125" type="line"/>
+      <point x="630.5969174194336" y="385.64227294921875" type="line"/>
+      <point x="38.32690002441407" y="191.64227294921875" type="line"/>
+    </contour>
+  </outline>
+</glyph>

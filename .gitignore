@@ -1,0 +1,16 @@
+Build/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+.pytest_cache/
+.ruff_cache/
+node_modules/
+
+# Local distribution. Only variable reference fonts are tracked.
+fonts/ttf/
+fonts/webfonts/
+fonts/OFL.txt
+
+.tools/

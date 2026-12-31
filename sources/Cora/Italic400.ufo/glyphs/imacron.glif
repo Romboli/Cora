@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="imacron" format="2">
+  <advance width="315"/>
+  <unicode hex="012B"/>
+  <outline>
+    <contour>
+      <point x="74.0" y="0.0" type="line"/>
+      <point x="156.17000000000002" y="498.0" type="line"/>
+      <point x="241.17000000000002" y="498.0" type="line"/>
+      <point x="159.0" y="0.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="77.58" y="552.0" type="line"/>
+      <point x="87.81" y="614.0" type="line"/>
+      <point x="347.81" y="614.0" type="line"/>
+      <point x="337.58" y="552.0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="seven.den" format="2">
+  <advance width="330"/>
+  <outline>
+    <contour>
+      <point x="19.62786102294922" y="376.32000732421875" type="line"/>
+      <point x="310.3721008300781" y="376.32000732421875" type="line"/>
+      <point x="310.3721008300781" y="335.8715515136719" type="line"/>
+      <point x="145.1158905029297" y="0.0" type="line"/>
+      <point x="74.64743041992188" y="0.4108438193798065" type="line"/>
+      <point x="237.67445373535156" y="324.531494140625" type="line"/>
+      <point x="19.62786102294922" y="324.1206359863281" type="line"/>
+    </contour>
+  </outline>
+</glyph>

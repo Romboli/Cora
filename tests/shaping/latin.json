@@ -1,0 +1,16 @@
+{
+  "configuration": {
+    "collidoscope": {"bases": true, "marks": true, "faraway": true, "adjacent_clusters": true},
+    "forbidden_glyphs": [".notdef"]
+  },
+  "tests": [
+    {"input":"Ação fi 123","only":["RomboliCora[wght].ttf"],"expectation":"A=0+699|ccedilla=1+512|atilde=2+534|o=3+558|space=4+280|uniFB01=5+594|space=7+280|one=8+564|two=9+564|three=10+564"},
+    {"input":"Ação fi 123","only":["RomboliCora-Italic[wght].ttf"],"expectation":"A=0+699|ccedilla=1+512|atilde=2+534|o=3+558|space=4+280|uniFB01=5+594|space=7+280|one=8+564|two=9+564|three=10+564"},
+    {"input":"São Paulo, Goiás, Cora, amanhã, açúcar."},
+    {"input":"R$ 1.081,50 — Art. 5º, § 1º"},
+    {"input":"AVATAR Tecnologia Água WAVE Tóquio"},
+    {"input":"Ľudovít ľudia loď mať"},
+    {"input":"ação conexão eficiência escritório"},
+    {"input":"Il1 O0 rn m b d p q ffi fl ff"}
+  ]
+}

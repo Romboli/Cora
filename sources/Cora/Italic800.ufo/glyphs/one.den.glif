@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="one.den" format="2">
+  <advance width="344"/>
+  <outline>
+    <contour>
+      <point x="50.03358642578125" y="299.65252685546875" type="line"/>
+      <point x="182.75980865478516" y="376.32000732421875" type="line"/>
+      <point x="241.8812533569336" y="376.32000732421875" type="line"/>
+      <point x="189.6147615814209" y="59.55339050292969" type="line"/>
+      <point x="271.23539756774903" y="59.55339050292969" type="line"/>
+      <point x="261.4090881347656" y="0.0" type="line"/>
+      <point x="13.565910339355469" y="0.0" type="line"/>
+      <point x="23.392219772338862" y="59.55339050292969" type="line"/>
+      <point x="111.9592897796631" y="59.55339050292969" type="line"/>
+      <point x="155.17836517333984" y="294.56475830078125" type="line"/>
+      <point x="85.87358818054199" y="249.88731384277344" type="line"/>
+    </contour>
+  </outline>
+</glyph>

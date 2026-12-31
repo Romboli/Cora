@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="seven.prop" format="2">
+  <advance width="609"/>
+  <outline>
+    <contour>
+      <point x="44.90689468383789" y="672.0" type="line"/>
+      <point x="564.0930786132812" y="672.0" type="line"/>
+      <point x="564.0930786132812" y="599.7706298828125" type="line"/>
+      <point x="268.9926452636719" y="0.0" type="line"/>
+      <point x="143.1561279296875" y="0.7336496710777283" type="line"/>
+      <point x="434.27581787109375" y="579.5205078125" type="line"/>
+      <point x="44.90689468383789" y="578.786865234375" type="line"/>
+    </contour>
+  </outline>
+</glyph>

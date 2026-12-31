@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="jcircumflex" format="2">
+  <advance width="347"/>
+  <unicode hex="0135"/>
+  <outline>
+    <contour>
+      <point x="96.19039916992188" y="508.8267517089844" type="line"/>
+      <point x="246.64320373535156" y="508.8267517089844" type="line"/>
+      <point x="246.64320373535156" y="-38.596656799316406" type="line" smooth="yes"/>
+      <point x="246.64320373535156" y="-121.35808563232422"/>
+      <point x="211.56700622558594" y="-162.67904663085938" type="qcurve" smooth="yes"/>
+      <point x="176.49080871582032" y="-204.0"/>
+      <point x="97.83119842529297" y="-204.0" type="qcurve" smooth="yes"/>
+      <point x="80.39495788574219" y="-204.0"/>
+      <point x="35.70235061645508" y="-192.6200714111328" type="qcurve"/>
+      <point x="47.396275177001954" y="-83.0584716796875" type="line"/>
+      <point x="52.72156268084537" y="-91.62557983398438"/>
+      <point x="60.65686488007118" y="-91.62557983398438" type="qcurve" smooth="yes"/>
+      <point x="74.10192011307856" y="-91.62557983398438"/>
+      <point x="85.1461596415002" y="-81.82269287109375" type="qcurve" smooth="yes"/>
+      <point x="96.19039916992188" y="-72.0197982788086"/>
+      <point x="96.19039916992188" y="-40.48784637451172" type="qcurve" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="118.0" y="702.8267822265625" type="line"/>
+      <point x="228.0" y="702.8267822265625" type="line"/>
+      <point x="328.0" y="562.8267822265625" type="line"/>
+      <point x="239.0" y="562.8267822265625" type="line"/>
+      <point x="173.0" y="627.8267822265625" type="line"/>
+      <point x="107.0" y="562.8267822265625" type="line"/>
+      <point x="18.0" y="562.8267822265625" type="line"/>
+    </contour>
+  </outline>
+</glyph>

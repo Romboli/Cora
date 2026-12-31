@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="plusminus" format="2">
+  <advance width="560"/>
+  <unicode hex="00B1"/>
+  <outline>
+    <contour>
+      <point x="14.238750000000003" y="31.75" type="line"/>
+      <point x="27.273750000000007" y="110.75" type="line"/>
+      <point x="487.27374999999995" y="110.75" type="line"/>
+      <point x="474.23875" y="31.75" type="line"/>
+    </contour>
+    <contour>
+      <point x="64.06875" y="333.75" type="line"/>
+      <point x="77.10375" y="412.75" type="line"/>
+      <point x="537.10375" y="412.75" type="line"/>
+      <point x="524.06875" y="333.75" type="line"/>
+    </contour>
+    <contour>
+      <point x="226.93124999999998" y="166.25" type="line"/>
+      <point x="295.24125000000004" y="580.25" type="line"/>
+      <point x="374.24125000000004" y="580.25" type="line"/>
+      <point x="305.93125" y="166.25" type="line"/>
+    </contour>
+  </outline>
+</glyph>

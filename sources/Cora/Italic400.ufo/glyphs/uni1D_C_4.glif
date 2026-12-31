@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1DC4" format="2">
+  <unicode hex="1DC4"/>
+  <outline>
+    <contour>
+      <point x="-149.0" y="0" type="line"/>
+      <point x="-140.714" y="50.22" type="line"/>
+      <point x="-1.714" y="50.22" type="line"/>
+      <point x="128.2" y="140.0" type="line"/>
+      <point x="174.916" y="90.4" type="line"/>
+      <point x="11.0" y="0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

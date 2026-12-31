@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="asciicircum" format="2">
+  <advance width="567"/>
+  <unicode hex="005E"/>
+  <outline>
+    <contour>
+      <point x="86.135" y="419.0" type="line"/>
+      <point x="368.565" y="761.0" type="line"/>
+      <point x="537.135" y="419.0" type="line"/>
+      <point x="472.855" y="387.0" type="line"/>
+      <point x="348.435" y="639.0" type="line"/>
+      <point x="139.85500000000002" y="387.0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

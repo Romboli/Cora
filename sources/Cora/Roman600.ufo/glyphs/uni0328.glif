@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0328" format="2">
+  <unicode hex="0328"/>
+  <outline>
+    <contour>
+      <point x="-19.139999389648438" y="10.0" type="qcurve"/>
+      <point x="56.04999923706055" y="10.0" type="line"/>
+      <point x="-75.0" y="-120.0"/>
+      <point x="57.90999984741211" y="-92.5" type="qcurve"/>
+      <point x="71.25" y="-149.0" type="line"/>
+      <point x="-181.0" y="-206.0"/>
+    </contour>
+  </outline>
+</glyph>

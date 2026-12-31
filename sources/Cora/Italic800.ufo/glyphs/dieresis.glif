@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dieresis" format="2">
+  <advance width="410"/>
+  <unicode hex="00A8"/>
+  <outline>
+    <contour>
+      <point x="99.555" y="567.0" type="line"/>
+      <point x="120.345" y="693.0" type="line"/>
+      <point x="246.34500000000003" y="693.0" type="line"/>
+      <point x="225.555" y="567.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="289.555" y="567.0" type="line"/>
+      <point x="310.345" y="693.0" type="line"/>
+      <point x="436.345" y="693.0" type="line"/>
+      <point x="415.555" y="567.0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

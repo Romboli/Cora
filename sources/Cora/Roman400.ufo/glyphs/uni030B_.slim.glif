@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni030B.slim" format="2">
+  <outline>
+    <contour>
+      <point x="-38.613338470458984" y="140.0" type="line"/>
+      <point x="-1.8429529666900635" y="140.0" type="line"/>
+      <point x="-51.94765090942383" y="0.0" type="line"/>
+      <point x="-77.0" y="0.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="40.2296142578125" y="140.0" type="line"/>
+      <point x="77.00000762939453" y="140.0" type="line"/>
+      <point x="26.89530372619629" y="0.0" type="line"/>
+      <point x="1.842956781387329" y="0.0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

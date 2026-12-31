@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="acutecomb.slim" format="2">
+  <outline>
+    <contour>
+      <point x="-6.973118209838866" y="140.0" type="line"/>
+      <point x="110.5000015258789" y="140.0" type="line"/>
+      <point x="2.819355010986328" y="0.0" type="line"/>
+      <point x="-87.39999389648438" y="0.0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

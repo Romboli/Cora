@@ -1,0 +1,27 @@
+feature liga {
+    sub f f i by uniFB03;
+    sub f f l by uniFB04;
+    sub f f by uniFB00;
+    sub f i by uniFB01;
+    sub f l by uniFB02;
+} liga;
+feature sups {
+    sub [@fig plus hyphen equal parenleft parenright] by
+        [uni2070 uni00B9 uni00B2 uni00B3 uni2074 uni2075 uni2076 uni2077 uni2078 uni2079 uni207A uni207B
+        uni207C uni207D uni207E];
+    sub minus by uni207B;
+    sub [comma period] by [comma.sups period.sups];
+} sups;
+feature subs {
+    sub [@fig plus hyphen equal parenleft parenright] by
+        [uni2080 uni2081 uni2082 uni2083 uni2084 uni2085 uni2086 uni2087 uni2088 uni2089 uni208A uni208B
+        uni208C uni208D uni208E];
+    sub minus by uni208B;
+    sub [comma period] by [comma.subs period.subs];
+} subs;
+feature pnum {
+    sub @fig by @proportional;
+} pnum;
+feature tnum {
+    sub @proportional by @fig;
+} tnum;

@@ -1,0 +1,61 @@
+name: Cora QA
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_call:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version-file: .python-version
+      - uses: actions/setup-node@v6
+        with:
+          node-version-file: .node-version
+      - run: make setup
+      - name: Check publication history
+        if: github.event.repository.private == false
+        env:
+          SOURCE_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
+        run: .venv/bin/python scripts/privacy.py history "$SOURCE_SHA"
+      - name: Check incoming commit headers
+        env:
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
+        run: |
+          if [[ -z "$BASE" || "$BASE" =~ ^0+$ || "$GITHUB_REF_TYPE" == tag ]]; then
+            .tools/bin/cz check --allowed-prefixes --rev-range "$HEAD_SHA^!"
+          else
+            .tools/bin/cz check --allowed-prefixes --rev-range "$BASE..$HEAD_SHA"
+          fi
+      - name: Check repository and dependencies
+        run: make check audit
+      - name: Check release tag
+        if: github.ref_type == 'tag'
+        run: |
+          git merge-base --is-ancestor "$GITHUB_SHA" origin/main
+          PYTHONPATH=scripts .venv/bin/python -c 'import os, metadata; metadata.validate_tag(os.environ["GITHUB_REF_NAME"])'
+      - name: Run release checks
+        run: make release
+      - name: Compare all binaries with a second build
+        run: |
+          find fonts -type f -exec shasum -a 256 {} + > "$RUNNER_TEMP/reference"
+          make build
+          shasum -a 256 -c "$RUNNER_TEMP/reference"
+          git diff --exit-code -- fonts sources documentation
+          test -z "$(git ls-files --others --exclude-standard fonts sources documentation)"
+      - uses: actions/upload-artifact@v7
+        if: github.ref_type == 'tag' || github.event_name == 'workflow_dispatch'
+        with:
+          name: Cora
+          path: Build/work/assets/
+          if-no-files-found: error

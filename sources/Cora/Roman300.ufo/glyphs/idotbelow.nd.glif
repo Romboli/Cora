@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="idotbelow.nd" format="2">
+  <advance width="205"/>
+  <outline>
+    <contour>
+      <point x="65.0" y="0.0" type="line"/>
+      <point x="65.0" y="498.0" type="line"/>
+      <point x="140.0" y="498.0" type="line"/>
+      <point x="140.0" y="0.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="63.0" y="-117.0" type="line"/>
+      <point x="63.0" y="-38.0" type="line"/>
+      <point x="142.0" y="-38.0" type="line"/>
+      <point x="142.0" y="-117.0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

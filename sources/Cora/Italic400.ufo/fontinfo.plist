@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+  <dict>
+    <key>ascender</key>
+    <integer>928</integer>
+    <key>capHeight</key>
+    <integer>672</integer>
+    <key>copyright</key>
+    <string>Copyright 2026 The Romboli Cora Project Authors (https://github.com/Romboli/Cora)</string>
+    <key>descender</key>
+    <integer>-422</integer>
+    <key>familyName</key>
+    <string>Romboli Cora</string>
+    <key>italicAngle</key>
+    <real>-9.37</real>
+    <key>openTypeHheaAscender</key>
+    <integer>928</integer>
+    <key>openTypeHheaDescender</key>
+    <integer>-422</integer>
+    <key>openTypeHheaLineGap</key>
+    <integer>0</integer>
+    <key>openTypeNameDescription</key>
+    <string>A Latin sans serif for interfaces and continuous reading, designed in Brazil.</string>
+    <key>openTypeNameDesigner</key>
+    <string>Romboli</string>
+    <key>openTypeNameDesignerURL</key>
+    <string>https://romboli.com</string>
+    <key>openTypeNameLicense</key>
+    <string>This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org</string>
+    <key>openTypeNameLicenseURL</key>
+    <string>https://openfontlicense.org</string>
+    <key>openTypeNameManufacturer</key>
+    <string>Romboli</string>
+    <key>openTypeNameManufacturerURL</key>
+    <string>https://romboli.com</string>
+    <key>openTypeOS2Selection</key>
+    <array>
+      <integer>7</integer>
+      <integer>8</integer>
+    </array>
+    <key>openTypeOS2Type</key>
+    <array/>
+    <key>openTypeOS2TypoAscender</key>
+    <integer>928</integer>
+    <key>openTypeOS2TypoDescender</key>
+    <integer>-422</integer>
+    <key>openTypeOS2TypoLineGap</key>
+    <integer>0</integer>
+    <key>openTypeOS2VendorID</key>
+    <string>RMBL</string>
+    <key>openTypeOS2WeightClass</key>
+    <integer>400</integer>
+    <key>openTypeOS2WinAscent</key>
+    <integer>958</integer>
+    <key>openTypeOS2WinDescent</key>
+    <integer>369</integer>
+    <key>postscriptUnderlinePosition</key>
+    <integer>-135</integer>
+    <key>postscriptUnderlineThickness</key>
+    <integer>63</integer>
+    <key>styleName</key>
+    <string>Italic</string>
+    <key>unitsPerEm</key>
+    <integer>1000</integer>
+    <key>versionMajor</key>
+    <integer>1</integer>
+    <key>versionMinor</key>
+    <integer>123</integer>
+    <key>xHeight</key>
+    <integer>498</integer>
+  </dict>
+</plist>

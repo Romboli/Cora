@@ -1,0 +1,35 @@
+name: Release
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: read
+concurrency: release-${{ github.ref }}
+jobs:
+  quality:
+    uses: ./.github/workflows/qa.yml
+  publish:
+    needs: quality
+    if: github.repository == 'Romboli/Cora' && !github.event.repository.private && endsWith(github.actor, '[bot]')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: Cora
+          path: assets
+      - name: Verify tag and publish the approved files
+        working-directory: assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          set -euo pipefail
+          test "$(gh api "repos/$GH_REPO" --jq .private)" = false
+          test "$(gh api "repos/$GH_REPO/commits/$TAG" --jq .sha)" = "$GITHUB_SHA"
+          test "$(find . -type f | wc -l)" = 5
+          sha256sum --check --strict SHA256SUMS
+          gh release create "$TAG" --repo "$GH_REPO" --verify-tag --draft --notes "Verified font distribution." --title "${TAG#v}" ./*
+          gh release edit "$TAG" --repo "$GH_REPO" --draft=false

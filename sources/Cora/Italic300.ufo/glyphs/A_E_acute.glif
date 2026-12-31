@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="AEacute" format="2">
+  <advance width="882"/>
+  <unicode hex="01FC"/>
+  <outline>
+    <contour>
+      <point x="-25.0" y="0.0" type="line"/>
+      <point x="439.38" y="672.0" type="line"/>
+      <point x="507.38" y="672.0" type="line"/>
+      <point x="493.025" y="585.0" type="line"/>
+      <point x="55.5" y="0.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="189.36" y="184.0" type="line"/>
+      <point x="199.095" y="243.0" type="line"/>
+      <point x="419.595" y="243.0" type="line"/>
+      <point x="409.86" y="184.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="374.5" y="0.0" type="line"/>
+      <point x="485.38" y="672.0" type="line"/>
+      <point x="550.38" y="672.0" type="line"/>
+      <point x="439.5" y="0.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="475.645" y="613.0" type="line"/>
+      <point x="485.38" y="672.0" type="line"/>
+      <point x="894.38" y="672.0" type="line"/>
+      <point x="884.645" y="613.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="425.485" y="309.0" type="line"/>
+      <point x="435.22" y="368.0" type="line"/>
+      <point x="803.22" y="368.0" type="line"/>
+      <point x="793.485" y="309.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="374.5" y="0.0" type="line"/>
+      <point x="384.235" y="59.0" type="line"/>
+      <point x="801.235" y="59.0" type="line"/>
+      <point x="791.5" y="0.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="561.89" y="866.0" type="line"/>
+      <point x="642.89" y="866.0" type="line"/>
+      <point x="485.78999999999996" y="726.0" type="line"/>
+      <point x="433.79" y="726.0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

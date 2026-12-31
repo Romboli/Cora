@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="florin" format="2">
+  <advance width="495"/>
+  <unicode hex="0192"/>
+  <outline>
+    <contour>
+      <point x="-40.34" y="-196.0" type="qcurve"/>
+      <point x="-21.167000503540038" y="-79.80000305175781" type="line"/>
+      <point x="128.03299644470215" y="-79.80000305175781"/>
+      <point x="141.5299969482422" y="2.0" type="qcurve" smooth="yes"/>
+      <point x="226.9999969482422" y="520.0" type="line" smooth="yes"/>
+      <point x="259.3399969482422" y="716.0"/>
+      <point x="540.9399877929687" y="716.0" type="qcurve"/>
+      <point x="521.7669857788086" y="599.7999877929688" type="line"/>
+      <point x="382.7669857788086" y="599.7999877929688"/>
+      <point x="369.59998779296876" y="520.0" type="qcurve" smooth="yes"/>
+      <point x="284.12998779296873" y="2.0" type="line" smooth="yes"/>
+      <point x="251.45998779296872" y="-196.0"/>
+    </contour>
+    <contour>
+      <point x="83.99699798583984" y="381.79998779296875" type="line"/>
+      <point x="103.17000000000002" y="498.0" type="line"/>
+      <point x="477.9699877929687" y="498.0" type="line"/>
+      <point x="458.7969857788086" y="381.79998779296875" type="line"/>
+    </contour>
+  </outline>
+</glyph>

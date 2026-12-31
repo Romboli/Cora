@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="H18551" format="2">
+  <advance width="456"/>
+  <unicode hex="25AB"/>
+  <outline>
+    <contour>
+      <point x="44.480000000000004" y="112.0" type="line"/>
+      <point x="97.61000000000001" y="434.0" type="line"/>
+      <point x="419.61" y="434.0" type="line"/>
+      <point x="366.48" y="112.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="321.39" y="166.0" type="line"/>
+      <point x="356.7" y="380.0" type="line"/>
+      <point x="142.7" y="380.0" type="line"/>
+      <point x="107.38999999999999" y="166.0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

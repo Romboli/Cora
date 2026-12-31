@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni030C.pair" format="2">
+  <outline>
+    <contour>
+      <point x="-105.55" y="140.0" type="line"/>
+      <point x="-36.66" y="140.0" type="line"/>
+      <point x="11.385" y="69.0" type="line"/>
+      <point x="82.86" y="140.0" type="line"/>
+      <point x="151.75" y="140.0" type="line"/>
+      <point x="39.01" y="0.0" type="line"/>
+      <point x="-39.01" y="0.0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

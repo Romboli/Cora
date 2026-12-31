@@ -1,0 +1,27 @@
+default_install_hook_types: [pre-commit, commit-msg]
+repos:
+  - repo: local
+    hooks:
+      - id: staged
+        name: Check staged secrets
+        entry: gitleaks git --pre-commit --staged --redact=100 --no-banner
+        language: system
+        stages: [pre-commit]
+        pass_filenames: false
+      - id: lint
+        name: Check formatting, metadata and repository structure
+        entry: make lint
+        language: system
+        stages: [pre-commit]
+        pass_filenames: false
+        always_run: true
+      - id: identity
+        name: Check publication identity and message
+        entry: .venv/bin/python scripts/privacy.py message
+        language: system
+        stages: [commit-msg]
+      - id: conventional
+        name: Check Conventional Commits
+        entry: .tools/bin/cz check --allowed-prefixes --commit-msg-file
+        language: system
+        stages: [commit-msg]

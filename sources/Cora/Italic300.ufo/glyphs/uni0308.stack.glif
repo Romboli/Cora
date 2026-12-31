@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0308.stack" format="2">
+  <outline>
+    <contour>
+      <point x="-115.66999816894531" y="0.0" type="line"/>
+      <point x="-105.50269834518433" y="61.619998931884766" type="line"/>
+      <point x="-37.56269971847534" y="61.619998931884766" type="line"/>
+      <point x="-47.72999954223633" y="0.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="47.72999954223633" y="0.0" type="line"/>
+      <point x="57.89729936599731" y="61.619998931884766" type="line"/>
+      <point x="125.8372979927063" y="61.619998931884766" type="line"/>
+      <point x="115.66999816894531" y="0.0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

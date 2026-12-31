@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ogonek" format="2">
+  <advance width="410"/>
+  <unicode hex="02DB"/>
+  <outline>
+    <contour>
+      <point x="157.8499969482422" y="10.0" type="qcurve"/>
+      <point x="204.15" y="10.0" type="line"/>
+      <point x="37.745000000000005" y="-147.0"/>
+      <point x="198.21001220703124" y="-106.0" type="qcurve"/>
+      <point x="203.915" y="-149.0" type="line"/>
+      <point x="-23.990000000000002" y="-206.0"/>
+    </contour>
+  </outline>
+</glyph>

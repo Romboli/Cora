@@ -1,0 +1,269 @@
+languagesystem DFLT dflt;
+languagesystem latn dflt;
+languagesystem latn ROM;
+languagesystem latn WLF;
+languagesystem latn CAT;
+@narrowBases = [I i j l dotlessi uni0237 uniFB01 uniFB03 uniFB01.nd uniFB03.nd Igrave Iacute Icircumflex Idieresis igrave
+    iacute icircumflex idieresis Itilde itilde Imacron imacron Ibreve ibreve Iogonek iogonek Idotaccent
+    jcircumflex lacute uni013C lcaron uni01CF uni01D0 uni01F0 uni1E2C uni1E2D uni1E37 uni1E3B uni1E3D
+    uni1EC8 uni1EC9 uni1ECA uni1ECB uni1E2E uni1E2F uni1E39];
+@above = [acutecomb gravecomb uni0302 uni030C tildecomb uni0304 uni0308 uni0307 uni030A uni030B uni0306
+    hookabovecomb];
+# A single acute on compatibility IJ applies to both letters.
+lookup AccentI {
+    sub IJ by Iacute;
+    sub ij by iacute;
+} AccentI;
+lookup AppendJ {
+    sub acutecomb by J acutecomb;
+} AppendJ;
+lookup AppendLowerJ {
+    sub acutecomb by uni0237 acutecomb.slim;
+} AppendLowerJ;
+feature ccmp {
+    sub IJ' lookup AccentI acutecomb' lookup AppendJ;
+    sub ij' lookup AccentI acutecomb' lookup AppendLowerJ;
+} ccmp;
+@allAbove = [@above uni030D uni0311 uni1DC4 uni1DC5 uni1DC6];
+feature ccmp {
+    lookupflag UseMarkFilteringSet @allAbove;
+    sub [uniFB01 uniFB03]' @allAbove by [uniFB01.nd uniFB03.nd];
+    sub i' @allAbove by dotlessi;
+    sub j' @allAbove by uni0237;
+    sub iogonek' @allAbove by iogonek.nd;
+    sub uni1E2D' @allAbove by itildebelow.nd;
+    sub uni1ECB' @allAbove by idotbelow.nd;
+} ccmp;
+feature ccmp {
+    sub @narrowBases [uni1DC4 uni1DC5 uni1DC6 uni0311 uni0324]' by
+        [uni1DC4.narrow uni1DC5.narrow uni1DC6.narrow uni0311.narrow uni0324.narrow];
+    sub idieresis tildecomb' by tildecomb.pair;
+    sub uni1ECA tildecomb' uni1ECA tildecomb by tildecomb.pair;
+    sub uni1ECA tildecomb.pair uni1ECA tildecomb' by tildecomb.pair;
+    sub itilde uni030C' by uni030C.pair;
+    sub l uni0304' [l L] uni0304 by uni0304.slim;
+    sub l uni0304.slim l uni0304' by uni0304.slim;
+} ccmp;
+feature ccmp {
+    sub [j uni0237 jcircumflex uni01F0] uni0327' by cedilla.j;
+} ccmp;
+feature ccmp {
+    lookupflag UseMarkFilteringSet [uni0331 uni0327];
+    sub @narrowBases uni0331' by macronbelow.narrow;
+    sub @narrowBases uni0327' by cedilla.narrow;
+} ccmp;
+feature ccmp {
+    sub [@narrowBases t] uni032D' by uni032D.narrow;
+} ccmp;
+feature ccmp {
+    sub [@narrowBases t] uni032E' by uni032E.narrow;
+} ccmp;
+feature ccmp {
+    sub [@narrowBases t] uni0330' by uni0330.narrow;
+} ccmp;
+lookup splitCaps {
+    sub Agrave by A gravecomb;
+    sub Aacute by A acutecomb;
+    sub Acircumflex by A uni0302;
+    sub Atilde by A tildecomb;
+    sub Adieresis by A uni0308;
+    sub Aring by A uni030A;
+    sub Egrave by E gravecomb;
+    sub Eacute by E acutecomb;
+    sub Ecircumflex by E uni0302;
+    sub Edieresis by E uni0308;
+    sub Igrave by I gravecomb;
+    sub Iacute by I acutecomb;
+    sub Icircumflex by I uni0302;
+    sub Idieresis by I uni0308;
+    sub Ntilde by N tildecomb;
+    sub Ograve by O gravecomb;
+    sub Oacute by O acutecomb;
+    sub Ocircumflex by O uni0302;
+    sub Otilde by O tildecomb;
+    sub Odieresis by O uni0308;
+    sub Ugrave by U gravecomb;
+    sub Uacute by U acutecomb;
+    sub Ucircumflex by U uni0302;
+    sub Udieresis by U uni0308;
+    sub Yacute by Y acutecomb;
+    sub Amacron by A uni0304;
+    sub Abreve by A uni0306;
+    sub Cacute by C acutecomb;
+    sub Ccircumflex by C uni0302;
+    sub Cdotaccent by C uni0307;
+    sub Ccaron by C uni030C;
+    sub Dcaron by D uni030C;
+    sub Emacron by E uni0304;
+    sub Ebreve by E uni0306;
+    sub Edotaccent by E uni0307;
+    sub Ecaron by E uni030C;
+    sub Gcircumflex by G uni0302;
+    sub Gbreve by G uni0306;
+    sub Gdotaccent by G uni0307;
+    sub Hcircumflex by H uni0302;
+    sub Itilde by I tildecomb;
+    sub Imacron by I uni0304;
+    sub Ibreve by I uni0306;
+    sub Idotaccent by I uni0307;
+    sub Jcircumflex by J uni0302;
+    sub Lacute by L acutecomb;
+    sub Lcaron by L uni030C;
+    sub Nacute by N acutecomb;
+    sub Ncaron by N uni030C;
+    sub Omacron by O uni0304;
+    sub Obreve by O uni0306;
+    sub Ohungarumlaut by O uni030B;
+    sub Racute by R acutecomb;
+    sub Rcaron by R uni030C;
+    sub Sacute by S acutecomb;
+    sub Scircumflex by S uni0302;
+    sub Scaron by S uni030C;
+    sub Tcaron by T uni030C;
+    sub Utilde by U tildecomb;
+    sub Umacron by U uni0304;
+    sub Ubreve by U uni0306;
+    sub Uring by U uni030A;
+    sub Uhungarumlaut by U uni030B;
+    sub Wcircumflex by W uni0302;
+    sub Ycircumflex by Y uni0302;
+    sub Ydieresis by Y uni0308;
+    sub Zacute by Z acutecomb;
+    sub Zdotaccent by Z uni0307;
+    sub Zcaron by Z uni030C;
+    sub uni01CD by A uni030C;
+    sub uni01CF by I uni030C;
+    sub uni01D1 by O uni030C;
+    sub uni01D3 by U uni030C;
+    sub uni01E2 by AE uni0304;
+    sub Gcaron by G uni030C;
+    sub uni01E8 by K uni030C;
+    sub uni01F4 by G acutecomb;
+    sub uni01F8 by N gravecomb;
+    sub AEacute by AE acutecomb;
+    sub Oslashacute by Oslash acutecomb;
+    sub uni021E by H uni030C;
+    sub uni0226 by A uni0307;
+    sub uni022E by O uni0307;
+    sub uni0232 by Y uni0304;
+    sub uni1E02 by B uni0307;
+    sub uni1E0A by D uni0307;
+    sub uni1E1E by F uni0307;
+    sub uni1E20 by G uni0304;
+    sub uni1E22 by H uni0307;
+    sub uni1E26 by H uni0308;
+    sub uni1E30 by K acutecomb;
+    sub uni1E3E by M acutecomb;
+    sub uni1E40 by M uni0307;
+    sub uni1E44 by N uni0307;
+    sub uni1E54 by P acutecomb;
+    sub uni1E56 by P uni0307;
+    sub uni1E58 by R uni0307;
+    sub uni1E60 by S uni0307;
+    sub uni1E6A by T uni0307;
+    sub uni1E7C by V tildecomb;
+    sub Wgrave by W gravecomb;
+    sub Wacute by W acutecomb;
+    sub Wdieresis by W uni0308;
+    sub uni1E86 by W uni0307;
+    sub uni1E8A by X uni0307;
+    sub uni1E8C by X uni0308;
+    sub uni1E8E by Y uni0307;
+    sub uni1E90 by Z uni0302;
+    sub uni1EA2 by A hookabovecomb;
+    sub uni1EBA by E hookabovecomb;
+    sub uni1EBC by E tildecomb;
+    sub uni1EC8 by I hookabovecomb;
+    sub uni1ECE by O hookabovecomb;
+    sub uni1EE6 by U hookabovecomb;
+    sub Ygrave by Y gravecomb;
+    sub uni1EF6 by Y hookabovecomb;
+    sub uni1EF8 by Y tildecomb;
+    sub uni212B by A uni030A;
+    sub uni01EC by uni01EA uni0304;
+    sub uni1E08 by Ccedilla acutecomb;
+    sub uni1E1C by uni0228 uni0306;
+    sub uni1E38 by uni1E36 uni0304;
+    sub uni1E5C by uni1E5A uni0304;
+    sub uni1E68 by uni1E62 uni0307;
+    sub uni1EAC by uni1EA0 uni0302;
+    sub uni1EB6 by uni1EA0 uni0306;
+    sub uni1EC6 by uni1EB8 uni0302;
+    sub uni1ED8 by uni1ECC uni0302;
+    sub uni1EDA by Ohorn acutecomb;
+    sub uni1EDC by Ohorn gravecomb;
+    sub uni1EDE by Ohorn hookabovecomb;
+    sub uni1EE0 by Ohorn tildecomb;
+    sub uni1EE8 by Uhorn acutecomb;
+    sub uni1EEA by Uhorn gravecomb;
+    sub uni1EEC by Uhorn hookabovecomb;
+    sub uni1EEE by Uhorn tildecomb;
+    sub uni01EE by uni01B7 uni030C;
+} splitCaps;
+@caps = [A B C D E F G H I J K L M N O P Q R S T U V W X Y Z uni1E9E AE OE Thorn Eng IJ uni0190 uni0181
+    uni018A uni0198 uni01B3 Eth Dcroat Hbar Tbar Lslash Oslash Ldot Agrave Aacute Acircumflex Atilde
+    Adieresis Aring Ccedilla Egrave Eacute Ecircumflex Edieresis Igrave Iacute Icircumflex Idieresis
+    Ntilde Ograve Oacute Ocircumflex Otilde Odieresis Ugrave Uacute Ucircumflex Udieresis Yacute Amacron
+    Abreve Aogonek Cacute Ccircumflex Cdotaccent Ccaron Dcaron Emacron Ebreve Edotaccent Eogonek Ecaron
+    Gcircumflex Gbreve Gdotaccent uni0122 Hcircumflex Itilde Imacron Ibreve Iogonek Idotaccent
+    Jcircumflex uni0136 Lacute uni013B Lcaron Nacute uni0145 Ncaron Omacron Obreve Ohungarumlaut Racute
+    uni0156 Rcaron Sacute Scircumflex Scedilla Scaron uni0162 Tcaron Utilde Umacron Ubreve Uring
+    Uhungarumlaut Uogonek Wcircumflex Ycircumflex Ydieresis Zacute Zdotaccent Zcaron Ohorn Uhorn uni01CD
+    uni01CF uni01D1 uni01D3 uni01E2 Gcaron uni01E8 uni01EA uni01F4 uni01F8 AEacute Oslashacute uni0218
+    uni021A uni021E uni0226 uni0228 uni022E uni0232 uni1E02 uni1E04 uni1E06 uni1E0A uni1E0C uni1E0E
+    uni1E10 uni1E12 uni1E18 uni1E1A uni1E1E uni1E20 uni1E22 uni1E24 uni1E26 uni1E28 uni1E2A uni1E2C
+    uni1E30 uni1E32 uni1E34 uni1E36 uni1E3A uni1E3C uni1E3E uni1E40 uni1E42 uni1E44 uni1E46 uni1E48
+    uni1E4A uni1E54 uni1E56 uni1E58 uni1E5A uni1E5E uni1E60 uni1E62 uni1E6A uni1E6C uni1E6E uni1E70
+    uni1E74 uni1E76 uni1E7C uni1E7E Wgrave Wacute Wdieresis uni1E86 uni1E88 uni1E8A uni1E8C uni1E8E
+    uni1E90 uni1E92 uni1E94 uni1EA0 uni1EA2 uni1EB8 uni1EBA uni1EBC uni1EC8 uni1ECA uni1ECC uni1ECE
+    uni1EE4 uni1EE6 Ygrave uni1EF4 uni1EF6 uni1EF8 uni212B uni01D5 uni01D7 uni01D9 uni01DB uni01DE
+    uni01E0 uni01EC Aringacute uni022A uni022C uni0230 uni1E08 uni1E14 uni1E16 uni1E1C uni1E2E uni1E38
+    uni1E4C uni1E4E uni1E50 uni1E52 uni1E5C uni1E64 uni1E66 uni1E68 uni1E78 uni1E7A uni1EA4 uni1EA6
+    uni1EA8 uni1EAA uni1EAC uni1EAE uni1EB0 uni1EB2 uni1EB4 uni1EB6 uni1EBE uni1EC0 uni1EC2 uni1EC4
+    uni1EC6 uni1ED0 uni1ED2 uni1ED4 uni1ED6 uni1ED8 uni1EDA uni1EDC uni1EDE uni1EE0 uni1EE2 uni1EE8
+    uni1EEA uni1EEC uni1EEE uni1EF0 Omega uni24B9 uni0186 uni019F uni01E4 uni01B7 uni01EE uni0189 uni0402
+    uni03A9 uni019D uni0191 uni0194 uni01B2 uni018F];
+@slimForms = [acutecomb.slim gravecomb.slim uni0302.slim uni030C.slim tildecomb.slim uni0304.slim
+    uni0308.slim uni0307.slim uni030A.slim uni030B.slim uni0306.slim hookabovecomb.slim];
+@stackForms = [acutecomb.stack gravecomb.stack uni0302.stack uni030C.stack tildecomb.stack uni0304.stack
+    uni0308.stack uni0307.stack uni030A.stack uni030B.stack uni0306.stack hookabovecomb.stack];
+feature ccmp {
+    sub [Agrave Aacute Acircumflex Atilde Adieresis Aring Egrave Eacute Ecircumflex Edieresis Igrave
+        Iacute Icircumflex Idieresis Ntilde Ograve Oacute Ocircumflex Otilde Odieresis Ugrave Uacute
+        Ucircumflex Udieresis Yacute Amacron Abreve Cacute Ccircumflex Cdotaccent Ccaron Dcaron Emacron
+        Ebreve Edotaccent Ecaron Gcircumflex Gbreve Gdotaccent Hcircumflex Itilde Imacron Ibreve
+        Idotaccent Jcircumflex Lacute Lcaron Nacute Ncaron Omacron Obreve Ohungarumlaut Racute Rcaron
+        Sacute Scircumflex Scaron Tcaron Utilde Umacron Ubreve Uring Uhungarumlaut Wcircumflex
+        Ycircumflex Ydieresis Zacute Zdotaccent Zcaron uni01CD uni01CF uni01D1 uni01D3 uni01E2 Gcaron
+        uni01E8 uni01F4 uni01F8 AEacute Oslashacute uni021E uni0226 uni022E uni0232 uni1E02 uni1E0A
+        uni1E1E uni1E20 uni1E22 uni1E26 uni1E30 uni1E3E uni1E40 uni1E44 uni1E54 uni1E56 uni1E58 uni1E60
+        uni1E6A uni1E7C Wgrave Wacute Wdieresis uni1E86 uni1E8A uni1E8C uni1E8E uni1E90 uni1EA2 uni1EBA
+        uni1EBC uni1EC8 uni1ECE uni1EE6 Ygrave uni1EF6 uni1EF8 uni212B uni01EC uni1E08 uni1E1C uni1E38
+        uni1E5C uni1E68 uni1EAC uni1EB6 uni1EC6 uni1ED8 uni1EDA uni1EDC uni1EDE uni1EE0 uni1EE8 uni1EEA
+        uni1EEC uni1EEE uni01EE]' lookup splitCaps @above;
+} ccmp;
+feature ccmp {
+    sub @caps @above' @above by @stackForms;
+} ccmp;
+feature ccmp {
+    sub @stackForms @above' by @stackForms;
+} ccmp;
+feature ccmp {
+    lookupflag UseMarkFilteringSet @above;
+    sub [dotlessi uni0237 idotbelow.nd itildebelow.nd iogonek.nd uniFB01.nd uniFB03.nd] @above' by
+        @slimForms;
+} ccmp;
+# Match both acute accents when Dutch IJ is emphasized.
+feature ccmp {
+    sub iacute' uni0237 acutecomb.slim by iacute.ij;
+} ccmp;
+feature locl {
+    script latn;
+        language ROM;
+    sub [Scedilla scedilla uni0162 uni0163] by [uni0218 uni0219 uni021A uni021B];
+        language WLF;
+    sub Eng by Eng.wlf;
+        language CAT;
+    sub l periodcentered' l by periodcentered.catl;
+    sub L periodcentered' L by periodcentered.catL;
+} locl;

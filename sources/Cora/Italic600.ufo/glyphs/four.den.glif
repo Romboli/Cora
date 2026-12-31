@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="four.den" format="2">
+  <advance width="330"/>
+  <outline>
+    <contour>
+      <point x="9.348605804443359" y="129.94784545898438" type="line"/>
+      <point x="214.09388458251954" y="376.32000732421875" type="line"/>
+      <point x="273.7464877319336" y="376.32000732421875" type="line"/>
+      <point x="234.4861531829834" y="138.3785858154297" type="line"/>
+      <point x="282.925270614624" y="138.3785858154297" type="line"/>
+      <point x="274.58067180633543" y="87.80525970458984" type="line"/>
+      <point x="226.1415543746948" y="87.80525970458984" type="line"/>
+      <point x="211.6536865234375" y="0.0" type="line"/>
+      <point x="156.1956024169922" y="0.0" type="line"/>
+      <point x="170.68347026824952" y="87.80525970458984" type="line"/>
+      <point x="2.395079154968265" y="87.80525970458984" type="line"/>
+    </contour>
+    <contour>
+      <point x="71.6003140258789" y="136.44549560546875" type="line"/>
+      <point x="179.0280690765381" y="138.3785858154297" type="line"/>
+      <point x="212.23220657348634" y="311.3596496582031" type="line"/>
+    </contour>
+  </outline>
+</glyph>

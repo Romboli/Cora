@@ -1,0 +1,589 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cora · Typography Proofing Tool</title>
+  <style>
+    /*FONTS*/
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      --bg: white;
+      --ink: #161621;
+      --line: #dfdfe7;
+      --muted: #636372;
+      --accent: #5034ca;
+      --tint: #f1efff;
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font: 16px/1.45 Proof;
+    }
+    body.dark {
+      color-scheme: dark;
+      --bg: #171720;
+      --ink: #faf9ff;
+      --line: #393946;
+      --muted: #bbbaca;
+      --accent: #c0b1ff;
+      --tint: #332c51;
+    }
+    header,
+    form,
+    nav,
+    .row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    header,
+    form {
+      padding: 15px 3vw;
+      border-bottom: 1px solid var(--line);
+    }
+    header strong {
+      font-size: 17px;
+      letter-spacing: -0.5px;
+    }
+    header strong:before {
+      content: "";
+      display: inline-block;
+      width: 12px;
+      height: 12px;
+      background: var(--accent);
+      margin-right: 10px;
+    }
+    small,
+    label,
+    summary,
+    output,
+    header {
+      color: var(--muted);
+      font-size: 13px;
+    }
+    header strong,
+    output {
+      color: var(--ink);
+    }
+    header button {
+      margin-left: auto;
+    }
+    button,
+    select,
+    input {
+      font: inherit;
+      color: var(--ink);
+      background: var(--bg);
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      padding: 7px 10px;
+      max-width: 100%;
+      min-width: 0;
+      accent-color: var(--accent);
+    }
+    button,
+    select,
+    summary {
+      cursor: pointer;
+    }
+    button:hover,
+    button[aria-current="page"] {
+      background: var(--tint);
+      color: var(--accent);
+    }
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+    form {
+      position: sticky;
+      top: 0;
+      z-index: 2;
+      background: var(--bg);
+      gap: 10px 11px;
+    }
+    label {
+      display: flex;
+      gap: 6px;
+      align-items: center;
+      min-width: 0;
+    }
+    input[type="range"] {
+      width: 90px;
+      padding: 0;
+    }
+    input[type="number"] {
+      width: 68px;
+    }
+    aside {
+      padding: 32px 16px 16px 3vw;
+      border-right: 1px solid var(--line);
+    }
+    nav {
+      align-items: stretch;
+      flex-direction: column;
+      gap: 3px;
+    }
+    nav button {
+      text-align: left;
+      border-color: transparent;
+      padding: 8px 12px;
+    }
+    nav button[aria-current="page"] {
+      font-weight: 650;
+    }
+    section {
+      display: grid;
+      grid-template-columns: 210px minmax(0, 1fr);
+      min-height: calc(100vh - 134px);
+    }
+    main {
+      padding: 36px 5vw 96px;
+      min-width: 0;
+      overflow-wrap: anywhere;
+    }
+    h1 {
+      font-size: 24px;
+      letter-spacing: -0.75px;
+      margin: 0 0 24px;
+    }
+    h2,
+    summary {
+      font-weight: 550;
+      font-size: 14px;
+      color: var(--muted);
+      margin: 24px 0 12px;
+    }
+    .row {
+      justify-content: space-between;
+      border-bottom: 1px solid var(--line);
+      padding: 14px 0;
+    }
+    .type {
+      font: var(--slant) var(--w) var(--size) / var(--leading) Proof;
+      letter-spacing: var(--track);
+      text-align: var(--align);
+      font-kerning: var(--kern);
+      font-variant-ligatures: var(--liga);
+      font-synthesis: none;
+      white-space: pre-wrap;
+    }
+    .hero {
+      font-size: clamp(42px, 9vw, 142px);
+      line-height: 1.25;
+      letter-spacing: -0.04em;
+      padding: 16px 0 30px;
+    }
+    #sample {
+      max-width: 70ch;
+      margin-top: 24px;
+    }
+    [contenteditable] {
+      padding: 20px;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      min-height: 42vh;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+      gap: 1px;
+      background: var(--line);
+      margin-top: 22px;
+    }
+    .glyph {
+      padding: 10px;
+      text-align: center;
+      background: var(--bg);
+      font-size: 12px;
+    }
+    .glyph div {
+      font-family: Index;
+      font-size: clamp(36px, calc(var(--size) * 2.5), 80px);
+      text-align: center;
+      line-height: 1.65;
+    }
+    pre {
+      white-space: pre-wrap;
+      font-size: 12px;
+    }
+    @media (max-width: 960px) {
+      section {
+        display: block;
+      }
+      aside {
+        padding: 12px 3vw;
+        border-bottom: 1px solid var(--line);
+      }
+      nav {
+        flex-direction: row;
+        flex-wrap: nowrap;
+        overflow: auto;
+      }
+      nav button {
+        flex: none;
+      }
+      form {
+        position: static;
+      }
+      main {
+        padding: 24px 4vw;
+      }
+      header,
+      form {
+        gap: 8px;
+      }
+    }
+  </style>
+  <header>
+    <strong id="name"></strong>Typography Proofing Tool <small id="build"></small
+    ><button id="theme" aria-pressed="false">Dark mode</button>
+  </header>
+  <form>
+    <label
+      >Weight <input id="weight" type="range" min="300" max="800" value="400" /><output
+        for="weight"
+      ></output
+    ></label>
+    <label>Size <input id="size" type="number" value="18" min="6" max="256" />px</label>
+    <label><input id="italic" type="checkbox" /> Italic</label>
+    <label
+      >Leading <input type="number" id="leading" value="1.5" step=".05" min=".5" max="4"
+    /></label>
+    <label
+      >Tracking
+      <input type="number" id="tracking" value="0" min="-100" max="300" step="5" />‰</label
+    >
+    <label
+      >Align
+      <select id="align">
+        <option>Left</option>
+        <option>Center</option>
+        <option>Right</option>
+        <option>Justify</option>
+      </select></label
+    >
+    <label><input id="kern" type="checkbox" checked />Kerning</label>
+    <label><input id="liga" type="checkbox" checked />Ligatures</label>
+    <button type="reset" id="reset">Reset</button>
+  </form>
+  <section>
+    <aside><nav aria-label="Proof sections"></nav></aside>
+    <main></main>
+  </section>
+  <script>
+    // Render the local proof generated by make proof. No network or storage required.
+    const data = PROOF_DATA;
+    const $ = (s) => document.querySelector(s),
+      main = $("main"),
+      form = $("form"),
+      corpus = data.sections;
+    const pages = [
+      "Overview",
+      "Reading",
+      "Glyphs",
+      "Languages",
+      "Diacritics",
+      "Punctuation",
+      "Numbers",
+      "Symbols",
+      "OpenType",
+      "Spacing",
+      "Layout",
+      "Playground",
+    ];
+    const weights = Object.keys(data.styles);
+    $("#name").textContent = data.name;
+    $("#build").textContent = "v" + data.version + "  /  " + data.commit;
+    $("#weight").min = weights[0];
+    $("#weight").max = weights.at(-1);
+    function node(tag, text = "", parent = main, cls = "") {
+      const el = document.createElement(tag);
+      el.textContent = text;
+      el.className = cls;
+      parent.append(el);
+      return el;
+    }
+    function proof(text, parent = main, lang = "en") {
+      const el = node("div", text, parent, "type");
+      el.lang = lang;
+      return el;
+    }
+    function apply() {
+      const numeric = (id) => {
+        const e = $("#" + id);
+        return Math.max(+e.min, Math.min(+e.max, e.value === "" ? +e.defaultValue : +e.value));
+      };
+      $("output").value = $("#weight").value;
+      const values = {
+        w: $("#weight").value,
+        size: numeric("size") + "px",
+        slant: $("#italic").checked ? "italic" : "normal",
+        leading: numeric("leading"),
+        track: numeric("tracking") / 1000 + "em",
+        align: $("#align").value.toLowerCase(),
+        kern: $("#kern").checked ? "normal" : "none",
+        liga: $("#liga").checked ? "common-ligatures" : "none",
+      };
+      for (const [k, v] of Object.entries(values)) main.style.setProperty("--" + k, v);
+    }
+    form.oninput = apply;
+    form.onsubmit = (e) => e.preventDefault();
+    form.onreset = (e) => {
+      e.preventDefault();
+      for (const el of form.elements) {
+        if (el.tagName === "SELECT") el.selectedIndex = 0;
+        else if (el.type === "checkbox") el.checked = el.defaultChecked;
+        else if (el.tagName === "INPUT") el.value = el.defaultValue;
+      }
+      apply();
+    };
+    $("#theme").onclick = (e) =>
+      e.target.setAttribute("aria-pressed", document.body.classList.toggle("dark"));
+    function choose(id, title, options, render) {
+      const label = node("label", title),
+        select = node("select", "", label),
+        area = node("div");
+      select.id = id;
+      options.forEach((t, i) => select.add(new Option(t, i)));
+      select.onchange = () => {
+        area.replaceChildren();
+        render(+select.value, area);
+      };
+      select.onchange();
+    }
+    function lines(rows, area) {
+      for (const [lang, text] of rows) proof(text, area, lang).style.marginBottom = ".8em";
+    }
+    let draft = "São Paulo, às três da manhã.\nThe city is still awake.";
+    let columnObserver;
+    function show(page) {
+      columnObserver?.disconnect();
+      for (const b of $("nav").children)
+        b.setAttribute("aria-current", b.textContent === page ? "page" : "false");
+      main.replaceChildren();
+      node("h1", page);
+      const story = Object.values(corpus)[0],
+        marks = corpus.Punctuation;
+      switch (page) {
+        case "Overview":
+          node(
+            "small",
+            data.glyphs.length +
+              " glyphs　/　" +
+              weights.length +
+              " named weights　/　Roman and Italic",
+          );
+          proof(data.name).classList.add("hero");
+          for (const w of weights) {
+            const row = node("div", "", main, "row");
+            node("small", w + " · " + data.styles[w], row);
+            for (const style of ["normal", "italic"])
+              Object.assign(proof("Ação e memória", row, "pt-BR").style, {
+                fontWeight: w,
+                fontStyle: style,
+              });
+          }
+          const license = node("details");
+          node("summary", "Licenses and attribution", license);
+          node("pre", data.license, license);
+          break;
+        case "Reading":
+          choose(
+            "story",
+            "Text",
+            Object.keys(corpus).slice(0, Object.keys(corpus).indexOf("Diacritics")),
+            (i, a) => {
+              const t = proof("", a);
+              t.id = "sample";
+              lines(Object.values(corpus)[i], t);
+            },
+          );
+          break;
+        case "Glyphs": {
+          const search = node("input", "", node("label", "Find"));
+          search.id = "search";
+          search.type = "search";
+          search.placeholder = "Character, name, U+0133 or #42";
+          const count = node("output"),
+            grid = node("div");
+          grid.className = "grid";
+          search.oninput = () => {
+            grid.replaceChildren();
+            const literal = Array.from(search.value).length === 1;
+            const q = literal ? search.value : search.value.trim().toLowerCase();
+            data.glyphs.forEach(([name, code], i) => {
+              const chars = code
+                ? code
+                    .split(" ")
+                    .map((c) => String.fromCodePoint(parseInt(c.slice(2), 16)))
+                    .join("")
+                : "";
+              if (
+                q &&
+                !(/^#\d+$/.test(q)
+                  ? q === "#" + i
+                  : literal
+                    ? chars.includes(q)
+                    : (name + " " + code).toLowerCase().includes(q))
+              )
+                return;
+              const card = node("article", "", grid, "glyph");
+              node("small", "#" + i, card);
+              if (i) proof(String.fromCharCode(0xe000 + i), card);
+              else node("p", "Missing glyph", card);
+              node("span", name, card);
+              node("br", "", card);
+              node("small", code || "Unencoded", card);
+            });
+            count.value = grid.children.length + " glyphs";
+          };
+          search.oninput();
+          break;
+        }
+        case "Languages":
+          node("small", "Inventory and sample availability indicate coverage, not native review.");
+          choose(
+            "language",
+            "Language",
+            data.languages.map((r) => r[0] + " · " + r[1]),
+            (i, a) => {
+              const [name, lang, kind, abc, samples, missingMarks, auxiliary] = data.languages[i];
+              node("h2", name + " · " + kind, a);
+              node(
+                "small",
+                samples.length +
+                  " reference texts · Inventory coverage does not imply native review.",
+                a,
+              );
+              if (auxiliary) node("p", "Auxiliary characters outside this font · " + auxiliary, a);
+              if (missingMarks)
+                node(
+                  "p",
+                  "Exemplar marks outside this font · " +
+                    missingMarks +
+                    ". Their use depends on the orthography.",
+                  a,
+                );
+              lines(
+                [abc, ...samples].filter(Boolean).map((s) => [lang, s]),
+                a,
+              );
+            },
+          );
+          break;
+        case "Diacritics":
+          lines(corpus.Diacritics);
+          break;
+        case "Punctuation":
+          lines(marks);
+          break;
+        case "Numbers":
+          lines(corpus.Numbers);
+          break;
+        case "Symbols":
+          lines(corpus.Symbols);
+          break;
+        case "OpenType":
+          node(
+            "small",
+            "Each pair shows the same text with one OpenType feature disabled and enabled.",
+          );
+          for (const [tag, text] of Object.entries({
+            mark: "x\u0301 · q\u0308",
+            mkmk: "x\u0301\u0308 · l\u0303\u0301",
+            ccmp: "i\u0307 · ﬁ\u0301",
+            liga: "office · affinity · floral",
+            locl: "Ŋ · Ŋa · Ŋe",
+            frac: "1/2 123/456 · 1/2 345%",
+            numr: "0123456789",
+            dnom: "0123456789",
+            sups: "123+45",
+            subs: "123+45",
+            pnum: "1111 0000 8888",
+            tnum: "1111 0000 8888",
+            kern: "AVATAR To Wa",
+          })) {
+            node("h2", tag + " · Off / On");
+            for (const state of [0, 1])
+              proof(text, main, tag === "locl" ? "wo" : "en").style.fontFeatureSettings =
+                (tag === "tnum" ? '"pnum" 1, ' : "") + '"' + tag + '" ' + state;
+          }
+          node("h2", "Automatic fractions · U+2044");
+          proof("1⁄2 123⁄456 · 1⁄2 345% · 1⁄2\u202f123⁄456");
+          break;
+        case "Spacing":
+          lines([...corpus.Spacing, ...corpus.Context]);
+          break;
+        case "Layout":
+          node("small").id = "columnHint";
+          choose("columns", "Columns", ["1", "2", "3"], (i, a) => {
+            a.style.columnCount = i + 1;
+            const hint = $("#columnHint");
+            const measure = () => {
+              const em = parseFloat(getComputedStyle(a).fontSize);
+              const visible = Math.min(
+                i + 1,
+                Math.max(1, Math.floor((a.clientWidth / em + 2) / 16)),
+              );
+              hint.textContent =
+                visible < i + 1
+                  ? "Showing " + visible + " of " + (i + 1) + " columns to fit this width."
+                  : "";
+            };
+            columnObserver?.disconnect();
+            columnObserver = new ResizeObserver(measure);
+            columnObserver.observe(a);
+            a.style.columnWidth = "14em";
+            a.style.columnGap = "2em";
+            a.style.marginTop = "24px";
+            lines(story, a);
+          });
+          break;
+        case "Playground": {
+          node("small", "Type or paste plain text. Unmapped characters may use a system fallback.");
+          const editor = proof(draft);
+          editor.id = "sample";
+          editor.contentEditable = "plaintext-only";
+          editor.setAttribute("aria-label", "Editable sample");
+          const feedback = node("p");
+          feedback.setAttribute("role", "status");
+          const supported = new Set(data.glyphs.flatMap(([, code]) => code.split(" ")));
+          function inspect() {
+            const missing = [
+              ...new Set(
+                Array.from(draft)
+                  .filter((c) => !["\n", "\t"].includes(c))
+                  .map((c) => "U+" + c.codePointAt(0).toString(16).toUpperCase().padStart(4, "0"))
+                  .filter((code) => !supported.has(code)),
+              ),
+            ];
+            feedback.textContent = missing.length
+              ? "Outside the character map · " + missing.join("  ")
+              : "All characters mapped";
+          }
+          editor.oninput = () => {
+            draft = editor.innerText;
+            inspect();
+          };
+          inspect();
+          break;
+        }
+      }
+    }
+    for (const page of pages) {
+      const b = node("button", page, $("nav"));
+      b.onclick = () => {
+        history.replaceState(null, "", "#" + page.toLowerCase());
+        show(page);
+      };
+    }
+    function navigate() {
+      show(pages.find((p) => p.toLowerCase() === location.hash.slice(1)) || pages[0]);
+    }
+    window.onhashchange = navigate;
+    apply();
+    navigate();
+  </script>
+</html>
