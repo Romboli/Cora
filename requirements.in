@@ -8,7 +8,7 @@ ttfautohint-py
 opentype-sanitizer
 uharfbuzz
 pillow
-numpy==2.3.5
+numpy==2.5.5
 
 freetype-py
 gfsubsets
@@ -16,6 +16,6 @@ protobuf
 ufoLib2
 PyYAML
 markdown-it-py
-pytest==9.0.3
-ruff==0.14.10
+pytest==9.2.0
+ruff==0.17.8
 packaging
