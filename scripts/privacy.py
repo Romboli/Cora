@@ -101,7 +101,7 @@ def check_assets(root):
         check_file(file.name, file.read_bytes(), denied)
 
 
-def check_identity(line, *, committer=False, github_author=False):
+def check_identity(line, *, committer=False, github_author=False, integrated_author=None):
     identity = line.rsplit(" ", 2)[0]
     if identity == IDENTITY or (committer and identity == "GitHub <noreply@github.com>"):
         return
@@ -109,6 +109,13 @@ def check_identity(line, *, committer=False, github_author=False):
         "dependabot[bot] <49699333+dependabot[bot]@" + "users.noreply.github.com>"
     ):
         return
+    # GitHub rebase uses the profile display name for the committer on protected main.
+    if committer and integrated_author and re.fullmatch(r"[A-Za-z0-9-]{1,39} <[^<>]+>", identity):
+        mailbox = integrated_author.rsplit(" ", 2)[0].split(" <")[-1]
+        if mailbox.endswith("@" + "users.noreply.github.com>") and identity.endswith(
+            " <" + mailbox
+        ):
+            return
     if not re.fullmatch(
         r"([A-Za-z0-9][A-Za-z0-9-]{0,38}) <[1-9][0-9]*\+\1@users[.]noreply[.]github[.]com>",
         identity,
@@ -147,16 +154,28 @@ def check_tree(tree, seen, denied):
 def check_history(head, *exclude):
     denied = terms()
     seen: set[tuple[str, str]] = set()
+    main = "refs/remotes/origin/main"
+    integrated = (
+        set(git("rev-list", main).decode().splitlines())
+        if git("branch", "-r", "--list", "origin/main")
+        else set()
+    )
     for commit in git("rev-list", head, *exclude).decode().splitlines():
         raw = git("cat-file", "commit", commit).decode()
         headers, message = raw.split("\n\n", 1)
         github = "\ncommitter GitHub <noreply@github.com> " in headers
+        author = None
         for line in headers.replace("\n ", " ").split("\n"):
             kind, value = line.split(" ", 1)
             if kind in {"author", "committer"}:
                 check_identity(
-                    value, committer=kind == "committer", github_author=github and kind == "author"
+                    value,
+                    committer=kind == "committer",
+                    github_author=github and kind == "author",
+                    integrated_author=author if commit in integrated else None,
                 )
+                if kind == "author":
+                    author = value
             elif github and kind == "gpgsig" and value.startswith("-----BEGIN PGP SIGNATURE-----"):
                 continue
             elif kind not in {"parent", "tree"}:
