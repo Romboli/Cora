@@ -44,6 +44,10 @@ def test_github_attribution():
     mailbox = "123+sample-user@" + "users.noreply.github.com"
     check_identity(f"sample-user <{mailbox}> 0 +0000")
     check_identity("GitHub <noreply@github.com> 0 +0000", committer=True)
+    bot = "dependabot[bot] <49699333+dependabot[bot]@" + "users.noreply.github.com> 0 +0000"
+    check_identity(bot, github_author=True)
+    with pytest.raises(ValueError):
+        check_identity(bot)
     for invalid in [f"Full Name <{mailbox}>", f"other <{mailbox}>", "sample-user <qa@example.org>"]:
         with pytest.raises(ValueError):
             check_identity(invalid + " 0 +0000")

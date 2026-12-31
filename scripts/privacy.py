@@ -101,9 +101,13 @@ def check_assets(root):
         check_file(file.name, file.read_bytes(), denied)
 
 
-def check_identity(line, *, committer=False):
+def check_identity(line, *, committer=False, github_author=False):
     identity = line.rsplit(" ", 2)[0]
     if identity == IDENTITY or (committer and identity == "GitHub <noreply@github.com>"):
+        return
+    if github_author and identity == (
+        "dependabot[bot] <49699333+dependabot[bot]@" + "users.noreply.github.com>"
+    ):
         return
     if not re.fullmatch(
         r"([A-Za-z0-9][A-Za-z0-9-]{0,38}) <[1-9][0-9]*\+\1@users[.]noreply[.]github[.]com>",
@@ -146,17 +150,14 @@ def check_history(head, *exclude):
     for commit in git("rev-list", head, *exclude).decode().splitlines():
         raw = git("cat-file", "commit", commit).decode()
         headers, message = raw.split("\n\n", 1)
-        for line in headers.splitlines():
+        github = "\ncommitter GitHub <noreply@github.com> " in headers
+        for line in headers.replace("\n ", " ").split("\n"):
             kind, value = line.split(" ", 1)
             if kind in {"author", "committer"}:
-                check_identity(value, committer=kind == "committer")
-            elif kind == "gpgsig" and "committer GitHub <noreply@github.com> " in headers:
-                continue
-            elif (
-                kind == ""
-                and "\ngpgsig " in headers
-                and "committer GitHub <noreply@github.com> " in headers
-            ):
+                check_identity(
+                    value, committer=kind == "committer", github_author=github and kind == "author"
+                )
+            elif github and kind == "gpgsig" and value.startswith("-----BEGIN PGP SIGNATURE-----"):
                 continue
             elif kind not in {"parent", "tree"}:
                 raise ValueError("Unexpected commit metadata")
